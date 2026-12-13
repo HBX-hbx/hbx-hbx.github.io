@@ -19,7 +19,15 @@ redirect_from:
 
 # 👋 About Me
 
-Hi! I am a third-year PhD student at [Tsinghua University](https://www.tsinghua.edu.cn/), majoring in Computer Science and Technology. I am a member of [THUNLP](http://nlp.csai.tsinghua.edu.cn/), advised by [Prof. Zhiyuan Liu](http://nlp.csai.tsinghua.edu.cn/~lzy/). I received my bachelor's degree with honors from [Tsinghua University](https://www.tsinghua.edu.cn/) in June 2024. My research interests lie in natural language processing, with a focus on alignment, reinforcement learning, and self-evolving language models.
+Hi! I am a third-year Ph.D. student at [Tsinghua University](https://www.tsinghua.edu.cn/), majoring in Computer Science and Technology. I am a member of [THUNLP](http://nlp.csai.tsinghua.edu.cn/), advised by [Prof. Zhiyuan Liu](http://nlp.csai.tsinghua.edu.cn/~lzy/), and I am fortunate to work closely with [Dr. Chaojun Xiao](https://xcjthu.github.io/), [Prof. Ning Ding](https://www.stingning.cn/) and [Dr. Ganqu Cui](https://cgq15.github.io/). I received my bachelor's degree with honors from Tsinghua University in June 2024. I am currently a research intern at DeepSeek AI, working on post-training. I am also a co-founder of [Thinking-Space](https://thinking-space.ai/) and [OpenRUA](https://openrua.ai/).
+
+My research centers around large foundation models and post-training. My current research topics include:
+
+- **Alignment**: [Diffusion Reward Models](https://arxiv.org/pdf/2609.33803), [AIR](https://arxiv.org/pdf/2504.03612), [Tell Me More!](https://arxiv.org/pdf/2402.09205), [The Right Time Matters](https://arxiv.org/pdf/2406.11721)
+- **Post-Training**: [Rethinking OPD I](https://arxiv.org/pdf/2604.13016), [Rethinking OPD II](https://arxiv.org/pdf/2609.04172), [JustRL](https://arxiv.org/pdf/2512.16649), [Unsupervised RLVR](https://arxiv.org/pdf/2603.08660)
+- **Recursive Self-Improvement (RSI)**: [AutoSFT](https://arxiv.org/pdf/2610.22194), [AutoRLBench](https://thinking-space.ai/AutoRLBench/), [StudyBench](https://arxiv.org/pdf/2609.00787), [PACE-Bench](https://arxiv.org/pdf/2608.14441)
+
+If you are interested in collaboration, please feel free to reach out via e-mail!
 <!-- <a href='https://scholar.google.com/citations?user=mb36VikAAAAJ'><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fscholar.google.com%2Fcitations%3Fuser%3Dmb36VikAAAAJ&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a> -->
 
 <!-- My research interest includes neural machine translation and computer vision. I have published more than 100 papers at the top international AI conferences with total <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'>google scholar citations <strong><span id='total_cit'>260000+</span></strong></a> (You can also use google scholar badge <a href='https://scholar.google.com/citations?user=DhtAFkwAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>). -->
@@ -42,7 +50,9 @@ Hi! I am a third-year PhD student at [Tsinghua University](https://www.tsinghua.
   .news-list li { padding: 0.12rem 0; }
 </style>
 <ul class="news-list" aria-label="Recent news">
-  <li><em>2026.11</em>: &nbsp;📣 <a href="https://thinking-space.github.io/AutoRLBench/">AutoRLBench</a> has collected 50+ tasks and is still calling for contributions <a href="https://thinking-space.github.io/AutoRLBench/blog.html">Blog</a></li>
+  <li><em>2026.12</em>: &nbsp;🎉 Selected for the <strong>NSFC Youth Student Basic Research Project</strong> (国家自然科学基金青年学生基础研究项目, ¥300,000) — one of only 3 recipients in the Dept. of CST!</li>
+  <li><em>2026.11</em>: &nbsp;🎉 Honored to receive the 1984-Class Innovation Future Scholarship, First Prize, Dept. of CST, THU (Top 1)!</li>
+  <li><em>2026.11</em>: &nbsp;📣 <a href="https://thinking-space.ai/AutoRLBench/">AutoRLBench</a> has collected 50+ tasks and is still calling for contributions <a href="https://thinking-space.ai/AutoRLBench/blog.html">Blog</a></li>
   <li><em>2026.11</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2604.13016">Rethinking OPD I</a> received the TMLR <strong>Journal-to-Conference (J2C) Certification</strong></li>
   <li><em>2026.11</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2611.01560">uni-robot-agent</a> released at arXiv — a unified harness for robot-use agents with open-weight models <a href="https://github.com/Open-RUA/uni-robot-agent">GitHub</a> <a href="https://uni-robot-agent.com">Website</a></li>
   <li><em>2026.10</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2610.25749">CoDI</a> accepted by EMNLP 2026 as <strong>Oral</strong> with <strong>SAC Highlight Award</strong></li>
@@ -86,13 +96,19 @@ Hi! I am a third-year PhD student at [Tsinghua University](https://www.tsinghua.
 
 (* denotes equal/core contribution, <sup>†</sup> denotes project lead, <sup>‡</sup> indicates corresponding author.)
 
-[Google Scholar](https://scholar.google.com/citations?user=mb36VikAAAAJ) · **3600+ citations**
+[Google Scholar](https://scholar.google.com/citations?user=mb36VikAAAAJ) · **3800+ citations**
+
+- [AutoRLBench: Can AI Agents Diagnose and Repair RL Training Failures?](https://thinking-space.ai/AutoRLBench/)<br>
+  **Bingxiang He**<sup>†</sup> and the AutoRLBench Team<br>
+  *Blog* <a href="https://thinking-space.ai/AutoRLBench/"><i class="fas fa-globe" aria-hidden="true"></i> Project</a> · <a href="https://thinking-space.ai/AutoRLBench/contribute.html"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> Contribute</a> · <a href="https://thinking-space.ai/AutoRLBench/blog.html"><i class="fas fa-pen-nib" aria-hidden="true"></i> Blog</a> · <a href="https://github.com/Thinking-Space/AutoRLBench"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+
+  <small>▸[[Thread on X]](https://x.com/HBX_hbx/status/2123058076014272788) · Featured by [Zhihu Frontier](https://x.com/ZhihuFrontier/status/2123267374258536930) (X), [OpenBMB](https://mp.weixin.qq.com/s/-y6A_iDgIwJ2qVXxvf5M_Q), [TsinghuaNLP](https://mp.weixin.qq.com/s/H2ffRSw1crnmPNPwx0_XdA), [GAIR DAO](https://mp.weixin.qq.com/s/vLofmaxMiJd77bGxG9ufcA), [BAAI](https://mp.weixin.qq.com/s/Rq2zm9hTKfygcwtCeDq6GQ), [AI TIME](https://mp.weixin.qq.com/s/Gm8k-pw7ouoh4zo8u3xSIw), [QingKeAI](https://mp.weixin.qq.com/s/AxMY4AcUiOYj1N_mEmQqOg) ([2nd](https://mp.weixin.qq.com/s/KEtnFpMXUcJIx4uTeZ9GMQ)), and 3 more ([1](https://mp.weixin.qq.com/s/-zqj2AOetb7iTBqevRuXgA), [2](https://mp.weixin.qq.com/s/Sh1NlOqbWKuSC4sbkMudOg), [3](https://mp.weixin.qq.com/s/GMwkLVlWGL8_HNmadTrs2w))</small>
 
 - [Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/pdf/2611.01560)<br>
   Jiarui Yuan\*, Yuxin Zuo\*<sup>†</sup>, Xiaoyu Huang\*<sup>†</sup>, Wenbo Zhang\*, Kwanyoung Park\*, Junlin Yang\*, Tianxiang Zhang\*, Ruoqu Chen\*, Yutao Ouyang\*, **Bingxiang He**\*, Xingtai Lv\*, Hongjin Wu\*, Jiajun Liu, Jiahao Zhao, Tianwei Luo, Haozhan Li, Cheng Qian, Jiaxin Ge, Huan-ang Gao, Kaisen Yang, Jiaqi Deng, Qixin Xu, Siqiao Huang, Bowen Zhou, Mengdi Xu, Zhiyuan Liu, Pieter Abbeel, Ning Ding<br>
-  *Preprint* [[HF Paper]](https://huggingface.co/papers/2611.01560) [[GitHub 500+ Stars]](https://github.com/Open-RUA/uni-robot-agent) [[Website]](https://uni-robot-agent.com) [[Blog]](https://openrua.ai/uni-robot-agent)
+  *Submitted to CVPR 2027* [[HF Paper]](https://huggingface.co/papers/2611.01560) [[GitHub 600+ Stars]](https://github.com/Open-RUA/uni-robot-agent) [[Website]](https://uni-robot-agent.com) [[Blog]](https://openrua.ai/uni-robot-agent)
 
-  <small>▸[[112k+ views on X]](https://x.com/zuo_yuxin/status/2117635294115795134) · Featured on X by [QwenDevelopers](https://x.com/qwendevs/status/2117644199860601297), [Xiaoyu Huang](https://x.com/x_h_ucb/status/2117672915042959409), [Susu](https://x.com/NFT_Chen/status/2117672156746424381), [Shuai Bai](https://x.com/shuai_bai_/status/2117923246263927231), [Zhihu Frontier](https://x.com/ZhihuFrontier/status/2118300574915739927) · on WeChat by [TsinghuaNLP](https://mp.weixin.qq.com/s/Qne6wB2EpdcQi9dm16qXeg), [Synced](https://mp.weixin.qq.com/s/_CWa2_CbkfSKD9jSe7l11A), [QingKeAI](https://mp.weixin.qq.com/s/bfpdoe2LOY6P_DbSJCqr_A), and 8 more ([1](https://mp.weixin.qq.com/s/mdF2MZN7RURdU0MvEAfD5A), [2](https://mp.weixin.qq.com/s/nwa5NivgnLt1GOcOlmS7FA), [3](https://mp.weixin.qq.com/s/lCVF3NBWTpAtxNWgvWGP4A), [4](https://mp.weixin.qq.com/s/8r0fjUuxpWHktD9lbkK_MQ), [5](https://mp.weixin.qq.com/s/rZFFOZXA_gwL20sTyJ9N3w), [6](https://mp.weixin.qq.com/s/Qm0pmkfNGqlqmG0H7cct3A), [7](https://mp.weixin.qq.com/s/igroUZejbgseJHiUr0b_eg), [8](https://mp.weixin.qq.com/s/n6e6060w_2Pg78MToFNx9w))</small>
+  <small>▸[[112k+ views on X]](https://x.com/zuo_yuxin/status/2117635294115795134) · Featured on X by [QwenDevelopers](https://x.com/qwendevs/status/2117644199860601297), [Xiaoyu Huang](https://x.com/x_h_ucb/status/2117672915042959409), [Susu](https://x.com/NFT_Chen/status/2117672156746424381), [Shuai Bai](https://x.com/shuai_bai_/status/2117923246263927231), [ModelScope](https://x.com/ModelScope2022/status/2117635714313802099), [Zhihu Frontier](https://x.com/ZhihuFrontier/status/2118300574915739927) · on WeChat by [TsinghuaNLP](https://mp.weixin.qq.com/s/Qne6wB2EpdcQi9dm16qXeg), [Synced](https://mp.weixin.qq.com/s/_CWa2_CbkfSKD9jSe7l11A), [QingKeAI](https://mp.weixin.qq.com/s/bfpdoe2LOY6P_DbSJCqr_A), and 8 more ([1](https://mp.weixin.qq.com/s/mdF2MZN7RURdU0MvEAfD5A), [2](https://mp.weixin.qq.com/s/nwa5NivgnLt1GOcOlmS7FA), [3](https://mp.weixin.qq.com/s/lCVF3NBWTpAtxNWgvWGP4A), [4](https://mp.weixin.qq.com/s/8r0fjUuxpWHktD9lbkK_MQ), [5](https://mp.weixin.qq.com/s/rZFFOZXA_gwL20sTyJ9N3w), [6](https://mp.weixin.qq.com/s/Qm0pmkfNGqlqmG0H7cct3A), [7](https://mp.weixin.qq.com/s/igroUZejbgseJHiUr0b_eg), [8](https://mp.weixin.qq.com/s/n6e6060w_2Pg78MToFNx9w))</small>
 
 - [Cognitively Decoupled Meta-Induction for Out-of-Distribution Generalization](https://arxiv.org/pdf/2610.25749)<br>
   Yuqian Wang, Yuanzheng Wang, Chaojun Xiao<sup>‡</sup>, Ke Xu, **Bingxiang He**, Jinghan Tan, Zijun Chen, Lu Chen<sup>‡</sup>, Yi-Xin Huo, Maosong Sun<sup>‡</sup><br>
@@ -139,7 +155,7 @@ Hi! I am a third-year PhD student at [Tsinghua University](https://www.tsinghua.
   <small>▸ Adopted by [ModelBest (MiniCPM5)](https://github.com/OpenBMB/MiniCPM/tree/minicpm5#what-does-rl--opd-bring) and [ByteDance Seed's veRL](https://github.com/verl-project/verl/pull/6469) · [#1 on HF Daily Papers](https://huggingface.co/papers/2604.13016) · [19k+ views on X](https://x.com/HBX_hbx/status/2044464414829777354) · Featured by [AK](https://x.com/_akhaliq/status/2044444138582466652), [TuringPost](https://x.com/TheTuringPost/status/2046710304999104954), [QingKeAI](https://mp.weixin.qq.com/s/kBPunQnTnp2GEU3DbZRYGQ), [Synced](https://mp.weixin.qq.com/s/uUGZc2sireEyCJg8Q200aw), [OpenBMB](https://mp.weixin.qq.com/s/x32CJozGUhl9RKm0BiaciA), [TsinghuaNLP](https://mp.weixin.qq.com/s/vbt3JkS782byAzYPhC7NRw)</small>
 
 - [How Far Can Unsupervised RLVR Scale LLM Training?](https://arxiv.org/pdf/2603.08660)<br>
-  **Bingxiang He**\*, Yuxin Zuo\*<sup>†</sup>, Zeyuan Liu\*, Shangziqi Zhao\*, Zixuan Fu, Junlin Yang, Cheng Qian, Kaiyan Zhang, Yuchen Fan, Ganqu Cui, Xiusi Chen, Youbang Sun, Xingtai Lv, Xuekai Zhu, Li Sheng, Ran Li, Huan-ang Gao, Yuchen Zhang, Bowen Zhou<sup>‡</sup>, Zhiyuan Liu<sup>‡</sup>, Ning Ding<sup>‡</sup><br>
+  **Bingxiang He**\*, Yuxin Zuo\*, Zeyuan Liu\*, Shangziqi Zhao\*, Zixuan Fu, Junlin Yang, Cheng Qian, Kaiyan Zhang, Yuchen Fan, Ganqu Cui, Xiusi Chen, Youbang Sun, Xingtai Lv, Xuekai Zhu, Li Sheng, Ran Li, Huan-ang Gao, Yuchen Zhang, Bowen Zhou<sup>‡</sup>, Zhiyuan Liu<sup>‡</sup>, Ning Ding<sup>‡</sup><br>
   *ICLR 2026* [[GitHub 1k+ Stars]](https://github.com/PRIME-RL/TTRL/tree/urlvr-dev)<br>
   <small>▸ [#3 on HF Daily Papers](https://huggingface.co/papers/2603.08660) · [10k+ views on X](https://x.com/HBX_hbx/status/2031406636930338828) · Featured by [AK](https://x.com/_akhaliq/status/2031390379388350507), [TuringPost](https://x.com/TheTuringPost/status/2033856658615767496), [HuggingPapers](https://x.com/HuggingPapers/status/2031406570366525729), [sheriyuo](https://x.com/sheriyuo/status/2061382777623519284), [Synced](https://mp.weixin.qq.com/s/W6v7E-Rm3vybbjn265Ev4w), [OpenBMB](https://mp.weixin.qq.com/s/oR73dIBt2bPhO8dQcjmBCQ), [TsinghuaNLP](https://mp.weixin.qq.com/s/ovfQfgvbwS42RMemx6kyLQ)</small>
 
@@ -216,15 +232,28 @@ Hi! I am a third-year PhD student at [Tsinghua University](https://www.tsinghua.
 
 # 💼 Experience
 
-- *2026.03 - present*, [ModelBest (面壁智能)](https://www.modelbest.cn/), Beijing. Research Intern, Forward-Four Program (前进四计划). Working with [Postdoc Chaojun Xiao](https://xcjthu.github.io/). 
+- *2026.03 - 2026.09*, [ModelBest (面壁智能)](https://www.modelbest.cn/), Beijing. Research Intern, Forward-Four Program (前进四计划). Working with [Postdoc Chaojun Xiao](https://xcjthu.github.io/).
   - Post-training of the MiniCPM4 & MiniCPM5 series: SFT, RL, and on-policy distillation (OPD).
   - **AutoSFT**: a coding-agent that autonomously searches SFT data recipes; the SFT data engine of the pipeline. [[AutoSFT](https://arxiv.org/pdf/2610.22194)]
   - **RL**: a minimal, stable RL recipe landed as MiniCPM5's math & reasoning RL; diagnosing and fixing training collapse. [[JustRL I](https://arxiv.org/pdf/2512.16649), [JustRL II](https://x.com/HBX_hbx/status/2097249861355933879)]
   - **OPD**: co-developed the OPD recipe, integrated into MiniCPM5 as the cross-domain model-merging mechanism. [[Rethinking OPD I](https://arxiv.org/pdf/2604.13016), [Rethinking OPD II](https://arxiv.org/pdf/2609.04172)]
 
+- *2026.09 - present*, [DeepSeek AI](https://www.deepseek.com/), Beijing. Research Intern, post-training (MOPD).
+
+<span class='anchor' id='projects'></span>
+
+# 🚀 Projects
+
+- *2026.04 - present*, [Thinking-Space](https://thinking-space.ai/), Co-Founder. <a href="https://thinking-space.ai/"><i class="fas fa-globe" aria-hidden="true"></i> Homepage</a> · <a href="https://github.com/Thinking-Space"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+  - Studying the foundations of language intelligence, and building agents on top of it.
+- *2026.11 - present*, [OpenRUA](https://openrua.ai/), Co-Founder. <a href="https://openrua.ai/"><i class="fas fa-globe" aria-hidden="true"></i> Homepage</a> · <a href="https://github.com/Open-RUA"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+  - Building the open foundations for agents that act in the physical world: harness, data, and training.
+
 <span class='anchor' id='honors-and-awards'></span>
 
 # 🎖 Honors and Awards
+* National Natural Science Foundation of China (NSFC) Youth Student Basic Research Project, PI (国家自然科学基金青年学生基础研究项目, ¥300,000), only 3 recipients in the Dept. of CST. *2026.12*
+* 1984-Class Innovation Future Scholarship, First Prize, Dept. of CST, THU (Top 1). *2026.11*
 * TMLR Journal-to-Conference (J2C) Certification for [Rethinking OPD I](https://arxiv.org/pdf/2604.13016) (Top 10%). *2026.11*
 * EMNLP 2026 SAC Highlight Award for [CoDI](https://arxiv.org/pdf/2610.25749) (Oral, ~Top 0.13%). *2026.10*
 * CAST Young Scientific and Technological Talent Development Program (中国科协青年科技人才培育工程博士生专项计划), [THUNLP](https://mp.weixin.qq.com/s/GcJnvz8kLtjtlDIZTuIEDg). *2026.10*
@@ -236,6 +265,7 @@ Hi! I am a third-year PhD student at [Tsinghua University](https://www.tsinghua.
 * Outstanding Paper Award for Diploma Project, Tsinghua University (Top 5%). *2024.06*
 * Comprehensive Scholarship of Tsinghua University for 2022-2023, Dept. of CST (Top 10). *2023.10*
 * 12·9 Scholarship of Tsinghua University for 2021-2022, Dept. of CST (Top 1). *2022.10*
+* NeurIPS Datasets & Benchmarks 2022 **(Spotlight)** for [OpenBackdoor](https://arxiv.org/pdf/2206.08514). *2022.09*
 * Third Prize in THU Challenge Cup Academic Competition, Tsinghua University. *2022.04*
 * Comprehensive Scholarship of Tsinghua University for 2020-2021, Dept. of CST (Top 10). *2021.10*
 * Second Prize in Freshmen Scholarship, Tsinghua University (Top 10 in Guangdong Province, Gaokao). *2020.09*
@@ -244,7 +274,8 @@ Hi! I am a third-year PhD student at [Tsinghua University](https://www.tsinghua.
 
 # 💬 Invited Talks
 
-- AI-for-AI in Post-Training: from [AutoSFT](https://arxiv.org/pdf/2610.22194) to [AutoRLBench](https://thinking-space.github.io/AutoRLBench/). [T-ONE Session 1](https://mp.weixin.qq.com/s/0KLxfxdPDb7jMdvCgDW7tg) & [Session 2](https://mp.weixin.qq.com/s/xhbdjpM4L8WbTadsbngQyg). [BAAI](https://event.baai.ac.cn/activities/1105). *2026.11*
+- Scalable Post-Training for Large Models. Dept. of CST Rising Star OpenDay. [THU CST](https://mp.weixin.qq.com/s/xzwrWF_TFJFOny1zRExxYA). *2026.12*
+- AutoSFT → AutoRLBench: When AI builds itself / AI-for-AI in Post-Training. [CSSA Cambridge](https://mp.weixin.qq.com/s/wA-e6I1nVQdHHVfMRxLBSw). [T-ONE Session 1](https://mp.weixin.qq.com/s/0KLxfxdPDb7jMdvCgDW7tg) & [Session 2](https://mp.weixin.qq.com/s/xhbdjpM4L8WbTadsbngQyg). [Aseed](https://thu-cube-ai.feishu.link/app/app_17g58tzstwv/events/reczz28fkEWnOBPJ). [BAAI](https://event.baai.ac.cn/activities/1105). [QingKeAI](https://qingkeai.online/blog/AutoSFT-AutoRLBench). *2026.11 - 2026.12*
 - AMA (Ask Me Anything) on RSI as the host, related to [AutoSFT](https://arxiv.org/pdf/2610.22194) and  [AutoRLBench](https://thinking-space.github.io/AutoRLBench/). [QingKeAI](https://qingkeai.online/blog/2026-RSI) ([recap](https://mp.weixin.qq.com/s/k7ZxRP-QJJA9B5V1sZwRTA)). *2026.10*
 - Rethinking OPD [I](https://arxiv.org/pdf/2604.13016) & [II](https://arxiv.org/pdf/2609.04172). [QingKeAI](https://qingkeai.online/blog/Rethinking-OPD-talk). [BAAI](https://mp.weixin.qq.com/s/VTTcJRDHWppqB1-WW4TAkg). [Shanghai AI Lab](https://www.xiaohongshu.com/explore/6ab4f79e0000000013018eec). [DINQ Session 1](https://mp.weixin.qq.com/s/zwCWTr1TM99UofaHRMaHVw) ([recap](https://mp.weixin.qq.com/s/duzfHjwMtX4OMXRa4D3seA)). *2026.09*
 - [Rethinking OPD II: One-Shot OPD](https://arxiv.org/pdf/2609.04172). Paper walk-through on [YouTube](https://www.youtube.com/watch?v=gR-wGiTBd58). Featured by [Kian Kyars](https://x.com/neuralkian/status/2096467880909111300). *2026.08*
