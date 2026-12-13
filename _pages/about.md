@@ -23,9 +23,9 @@ Hi! I am a third-year Ph.D. student at [Tsinghua University](https://www.tsinghu
 
 My research centers around large foundation models and post-training. My current research topics include:
 
-- **Alignment**: [Diffusion Reward Models](https://arxiv.org/pdf/2609.33803), [AIR](https://arxiv.org/pdf/2504.03612), [Tell Me More!](https://arxiv.org/pdf/2402.09205), [The Right Time Matters](https://arxiv.org/pdf/2406.11721)
-- **Post-Training**: [Rethinking OPD I](https://arxiv.org/pdf/2604.13016), [Rethinking OPD II](https://arxiv.org/pdf/2609.04172), [JustRL](https://arxiv.org/pdf/2512.16649), [Unsupervised RLVR](https://arxiv.org/pdf/2603.08660)
-- **Recursive Self-Improvement (RSI)**: [AutoSFT](https://arxiv.org/pdf/2610.22194), [AutoRLBench](https://thinking-space.ai/AutoRLBench/), [StudyBench](https://arxiv.org/pdf/2609.00787), [PACE-Bench](https://arxiv.org/pdf/2608.14441)
+- **Alignment**: [Diffusion Reward Models](https://arxiv.org/pdf/2609.33803), [AIR](https://arxiv.org/pdf/2504.03612)@COLM 2025, [Tell Me More!](https://arxiv.org/pdf/2402.09205)@ACL 2024, [Dynamics of Zero-Shot Generalization](https://arxiv.org/pdf/2406.11721)@ACL 2025
+- **Post-Training**: [Rethinking OPD I](https://arxiv.org/pdf/2604.13016)@TMLR, [Rethinking OPD II](https://arxiv.org/pdf/2609.04172), [JustRL](https://arxiv.org/pdf/2512.16649)@ICLR 2026, [Unsupervised RLVR](https://arxiv.org/pdf/2603.08660)@ICLR 2026
+- **Recursive Self-Improvement (RSI)**: [AutoSFT](https://arxiv.org/pdf/2610.22194), [AutoRLBench](https://thinking-space.ai/AutoRLBench/), [StudyBench](https://arxiv.org/pdf/2609.00787)@EMNLP 2026, [PACE-Bench](https://arxiv.org/pdf/2608.14441)@EMNLP 2026
 
 If you are interested in collaboration, please feel free to reach out via e-mail!
 <!-- <a href='https://scholar.google.com/citations?user=mb36VikAAAAJ'><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fscholar.google.com%2Fcitations%3Fuser%3Dmb36VikAAAAJ&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a> -->
@@ -100,7 +100,7 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 
 - [AutoRLBench: Can AI Agents Diagnose and Repair RL Training Failures?](https://thinking-space.ai/AutoRLBench/)<br>
   **Bingxiang He**<sup>†</sup> and the AutoRLBench Team<br>
-  *Blog* <a href="https://thinking-space.ai/AutoRLBench/"><i class="fas fa-globe" aria-hidden="true"></i> Project</a> · <a href="https://thinking-space.ai/AutoRLBench/contribute.html"><i class="fas fa-hand-holding-heart" aria-hidden="true"></i> Contribute</a> · <a href="https://thinking-space.ai/AutoRLBench/blog.html"><i class="fas fa-pen-nib" aria-hidden="true"></i> Blog</a> · <a href="https://github.com/Thinking-Space/AutoRLBench"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+  [[Blog]](https://thinking-space.ai/AutoRLBench/blog.html) [[GitHub]](https://github.com/Thinking-Space/AutoRLBench) [[Contribute]](https://thinking-space.ai/AutoRLBench/contribute.html)
 
   <small>▸[[Thread on X]](https://x.com/HBX_hbx/status/2123058076014272788) · Featured by [Zhihu Frontier](https://x.com/ZhihuFrontier/status/2123267374258536930) (X), [OpenBMB](https://mp.weixin.qq.com/s/-y6A_iDgIwJ2qVXxvf5M_Q), [TsinghuaNLP](https://mp.weixin.qq.com/s/H2ffRSw1crnmPNPwx0_XdA), [GAIR DAO](https://mp.weixin.qq.com/s/vLofmaxMiJd77bGxG9ufcA), [BAAI](https://mp.weixin.qq.com/s/Rq2zm9hTKfygcwtCeDq6GQ), [AI TIME](https://mp.weixin.qq.com/s/Gm8k-pw7ouoh4zo8u3xSIw), [QingKeAI](https://mp.weixin.qq.com/s/AxMY4AcUiOYj1N_mEmQqOg) ([2nd](https://mp.weixin.qq.com/s/KEtnFpMXUcJIx4uTeZ9GMQ)), and 3 more ([1](https://mp.weixin.qq.com/s/-zqj2AOetb7iTBqevRuXgA), [2](https://mp.weixin.qq.com/s/Sh1NlOqbWKuSC4sbkMudOg), [3](https://mp.weixin.qq.com/s/GMwkLVlWGL8_HNmadTrs2w))</small>
 
@@ -244,9 +244,9 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 
 # 🚀 Projects
 
-- *2026.04 - present*, [Thinking-Space](https://thinking-space.ai/), Co-Founder. <a href="https://thinking-space.ai/"><i class="fas fa-globe" aria-hidden="true"></i> Homepage</a> · <a href="https://github.com/Thinking-Space"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+- *2026.04 - present*, [Thinking-Space](https://thinking-space.ai/), Co-Founder. <a href="https://github.com/Thinking-Space"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
   - Studying the foundations of language intelligence, and building agents on top of it.
-- *2026.11 - present*, [OpenRUA](https://openrua.ai/), Co-Founder. <a href="https://openrua.ai/"><i class="fas fa-globe" aria-hidden="true"></i> Homepage</a> · <a href="https://github.com/Open-RUA"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+- *2026.11 - present*, [OpenRUA](https://openrua.ai/), Co-Founder. <a href="https://github.com/Open-RUA"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
   - Building the open foundations for agents that act in the physical world: harness, data, and training.
 
 <span class='anchor' id='honors-and-awards'></span>
