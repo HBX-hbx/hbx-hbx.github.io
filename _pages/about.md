@@ -50,11 +50,11 @@ If you are interested in collaboration, please feel free to reach out via e-mail
   .news-list li { padding: 0.12rem 0; }
 </style>
 <ul class="news-list" aria-label="Recent news">
-  <li><em>2026.12</em>: &nbsp;🎉 Selected for the <strong>NSFC Youth Student Basic Research Project</strong> (国家自然科学基金青年学生基础研究项目, 3 recipients nationwide)!</li>
+  <li><em>2026.12</em>: &nbsp;🎉 Selected for the <strong>NSFC Youth Student Basic Research Project</strong> (国家自然科学基金青年学生基础研究项目)!</li>
   <li><em>2026.11</em>: &nbsp;🎉 Honored to receive the 1984-Class Innovation Future Scholarship (Top 1), Dept. of CST!</li>
   <li><em>2026.11</em>: &nbsp;📣 <a href="https://thinking-space.ai/AutoRLBench/">AutoRLBench</a> has collected 50+ tasks and is still calling for contributions <a href="https://thinking-space.ai/AutoRLBench/blog.html"><i class="fas fa-book" aria-hidden="true"></i> Blog</a></li>
   <li><em>2026.11</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2604.13016">Rethinking OPD I</a> received the TMLR <strong>Journal-to-Conference (J2C) Certification</strong></li>
-  <li><em>2026.11</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2611.01560">uni-robot-agent</a> released at arXiv — a unified harness for robot-use agents with open-weight models <a href="https://github.com/Open-RUA/uni-robot-agent"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a> <a href="https://uni-robot-agent.com">Website</a></li>
+  <li><em>2026.11</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2611.01560">uni-robot-agent</a> released at arXiv — a unified harness for robot-use agents with open-weight models <a href="https://github.com/Open-RUA/uni-robot-agent"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a> <a href="https://uni-robot-agent.com"><i class="fas fa-globe" aria-hidden="true"></i> Website</a></li>
   <li><em>2026.10</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2610.25749">CoDI</a> accepted by EMNLP 2026 as <strong>Oral</strong> with <strong>SAC Highlight Award</strong></li>
   <li><em>2026.10</em>: &nbsp;🎉 Selected for the CAST Young Scientific and Technological Talent Development Program (中国科协青年科技人才培育工程博士生专项计划)</li>
   <li><em>2026.10</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2610.22194">AutoSFT</a> released at arXiv <a href="https://github.com/Thinking-Space/AutoSFT"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
@@ -91,6 +91,7 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 
 
 
+
 <span class='anchor' id='publications'></span>
 
 # 📝 Publications 
@@ -107,9 +108,9 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 
 - [Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/pdf/2611.01560)<br>
   Jiarui Yuan\*, Yuxin Zuo\*<sup>†</sup>, Xiaoyu Huang\*<sup>†</sup>, Wenbo Zhang\*, Kwanyoung Park\*, Junlin Yang\*, Tianxiang Zhang\*, Ruoqu Chen\*, Yutao Ouyang\*, **Bingxiang He**\*, Xingtai Lv\*, Hongjin Wu\*, Jiajun Liu, Jiahao Zhao, Tianwei Luo, Haozhan Li, Cheng Qian, Jiaxin Ge, Huan-ang Gao, Kaisen Yang, Jiaqi Deng, Qixin Xu, Siqiao Huang, Bowen Zhou, Mengdi Xu, Zhiyuan Liu, Pieter Abbeel, Ning Ding<br>
-  *Submitted to CVPR 2027* [[HF Paper]](https://huggingface.co/papers/2611.01560) [<i class="fab fa-github" aria-hidden="true"></i> GitHub 600+ Stars](https://github.com/Open-RUA/uni-robot-agent) [<i class="fas fa-globe" aria-hidden="true"></i> Website](https://uni-robot-agent.com) [<i class="fas fa-book" aria-hidden="true"></i> Blog](https://openrua.ai/uni-robot-agent)
+  *Submitted to CVPR 2027* [<i class="fab fa-github" aria-hidden="true"></i> GitHub 600+ Stars](https://github.com/Open-RUA/uni-robot-agent) [<i class="fas fa-globe" aria-hidden="true"></i> Website](https://uni-robot-agent.com) [<i class="fas fa-book" aria-hidden="true"></i> Blog](https://openrua.ai/uni-robot-agent)
 
-  <small>▸[<span class="x-brand-icon" aria-hidden="true">𝕏</span> 112k+ views](https://x.com/zuo_yuxin/status/2117635294115795134) · Featured by [<span class="x-brand-icon" aria-hidden="true">𝕏</span> QwenDevelopers](https://x.com/qwendevs/status/2117644199860601297), [<span class="x-brand-icon" aria-hidden="true">𝕏</span> Xiaoyu Huang](https://x.com/x_h_ucb/status/2117672915042959409), [<span class="x-brand-icon" aria-hidden="true">𝕏</span> Susu](https://x.com/NFT_Chen/status/2117672156746424381), [<span class="x-brand-icon" aria-hidden="true">𝕏</span> Shuai Bai](https://x.com/shuai_bai_/status/2117923246263927231), [<span class="x-brand-icon" aria-hidden="true">𝕏</span> ModelScope](https://x.com/ModelScope2022/status/2117635714313802099), [<span class="x-brand-icon" aria-hidden="true">𝕏</span> Zhihu Frontier](https://x.com/ZhihuFrontier/status/2118300574915739927) · Featured by [<i class="fab fa-weixin" aria-hidden="true"></i> TsinghuaNLP](https://mp.weixin.qq.com/s/Qne6wB2EpdcQi9dm16qXeg), [<i class="fab fa-weixin" aria-hidden="true"></i> Synced](https://mp.weixin.qq.com/s/_CWa2_CbkfSKD9jSe7l11A), [<i class="fab fa-weixin" aria-hidden="true"></i> QingKeAI](https://mp.weixin.qq.com/s/bfpdoe2LOY6P_DbSJCqr_A), and 8 more ([<i class="fab fa-weixin" aria-hidden="true"></i> 1](https://mp.weixin.qq.com/s/mdF2MZN7RURdU0MvEAfD5A), [<i class="fab fa-weixin" aria-hidden="true"></i> 2](https://mp.weixin.qq.com/s/nwa5NivgnLt1GOcOlmS7FA), [<i class="fab fa-weixin" aria-hidden="true"></i> 3](https://mp.weixin.qq.com/s/lCVF3NBWTpAtxNWgvWGP4A), [<i class="fab fa-weixin" aria-hidden="true"></i> 4](https://mp.weixin.qq.com/s/8r0fjUuxpWHktD9lbkK_MQ), [<i class="fab fa-weixin" aria-hidden="true"></i> 5](https://mp.weixin.qq.com/s/rZFFOZXA_gwL20sTyJ9N3w), [<i class="fab fa-weixin" aria-hidden="true"></i> 6](https://mp.weixin.qq.com/s/Qm0pmkfNGqlqmG0H7cct3A), [<i class="fab fa-weixin" aria-hidden="true"></i> 7](https://mp.weixin.qq.com/s/igroUZejbgseJHiUr0b_eg), [<i class="fab fa-weixin" aria-hidden="true"></i> 8](https://mp.weixin.qq.com/s/n6e6060w_2Pg78MToFNx9w))</small>
+  <small>▸[🤗 HF Daily Paper](https://huggingface.co/papers/2611.01560) · [<span class="x-brand-icon" aria-hidden="true">𝕏</span> 112k+ views](https://x.com/zuo_yuxin/status/2117635294115795134) · Featured by [<span class="x-brand-icon" aria-hidden="true">𝕏</span> QwenDevelopers](https://x.com/qwendevs/status/2117644199860601297), [<span class="x-brand-icon" aria-hidden="true">𝕏</span> Xiaoyu Huang](https://x.com/x_h_ucb/status/2117672915042959409), [<span class="x-brand-icon" aria-hidden="true">𝕏</span> Susu](https://x.com/NFT_Chen/status/2117672156746424381), [<span class="x-brand-icon" aria-hidden="true">𝕏</span> Shuai Bai](https://x.com/shuai_bai_/status/2117923246263927231), [<span class="x-brand-icon" aria-hidden="true">𝕏</span> ModelScope](https://x.com/ModelScope2022/status/2117635714313802099), [<span class="x-brand-icon" aria-hidden="true">𝕏</span> Zhihu Frontier](https://x.com/ZhihuFrontier/status/2118300574915739927) · Featured by [<i class="fab fa-weixin" aria-hidden="true"></i> TsinghuaNLP](https://mp.weixin.qq.com/s/Qne6wB2EpdcQi9dm16qXeg), [<i class="fab fa-weixin" aria-hidden="true"></i> Synced](https://mp.weixin.qq.com/s/_CWa2_CbkfSKD9jSe7l11A), [<i class="fab fa-weixin" aria-hidden="true"></i> QingKeAI](https://mp.weixin.qq.com/s/bfpdoe2LOY6P_DbSJCqr_A), and 8 more ([<i class="fab fa-weixin" aria-hidden="true"></i> 1](https://mp.weixin.qq.com/s/mdF2MZN7RURdU0MvEAfD5A), [<i class="fab fa-weixin" aria-hidden="true"></i> 2](https://mp.weixin.qq.com/s/nwa5NivgnLt1GOcOlmS7FA), [<i class="fab fa-weixin" aria-hidden="true"></i> 3](https://mp.weixin.qq.com/s/lCVF3NBWTpAtxNWgvWGP4A), [<i class="fab fa-weixin" aria-hidden="true"></i> 4](https://mp.weixin.qq.com/s/8r0fjUuxpWHktD9lbkK_MQ), [<i class="fab fa-weixin" aria-hidden="true"></i> 5](https://mp.weixin.qq.com/s/rZFFOZXA_gwL20sTyJ9N3w), [<i class="fab fa-weixin" aria-hidden="true"></i> 6](https://mp.weixin.qq.com/s/Qm0pmkfNGqlqmG0H7cct3A), [<i class="fab fa-weixin" aria-hidden="true"></i> 7](https://mp.weixin.qq.com/s/igroUZejbgseJHiUr0b_eg), [<i class="fab fa-weixin" aria-hidden="true"></i> 8](https://mp.weixin.qq.com/s/n6e6060w_2Pg78MToFNx9w))</small>
 
 - [Cognitively Decoupled Meta-Induction for Out-of-Distribution Generalization](https://arxiv.org/pdf/2610.25749)<br>
   Yuqian Wang, Yuanzheng Wang, Chaojun Xiao<sup>‡</sup>, Ke Xu, **Bingxiang He**, Jinghan Tan, Zijun Chen, Lu Chen<sup>‡</sup>, Yi-Xin Huo, Maosong Sun<sup>‡</sup><br>
@@ -125,7 +126,7 @@ If you are interested in collaboration, please feel free to reach out via e-mail
   Xiangyang Wang\*, **Bingxiang He**\*<sup>‡</sup>, Zeyuan Liu, Jiaze Wang, Ziqing Qiao, Yuxin Zuo, Tianyu Yu, Qianyu Chen, Huan-ang Gao, Cheng Qian, Wenbin Zhang, Ran Li, Youbang Sun, Ning Ding, Yuanchun Shi, Zhiyuan Liu, Chaojun Xiao<sup>‡</sup>, Chun Yu<sup>‡</sup><br>
   *Preprint* [<i class="fab fa-github" aria-hidden="true"></i> GitHub](https://github.com/thunlp/DRM) [[HF Model]](https://huggingface.co/Teburile/DRM)
 
-  <small>▸[🤗 HF Paper](https://huggingface.co/papers/2609.33803) · [<span class="x-brand-icon" aria-hidden="true">𝕏</span> 32k+ views](https://x.com/HBX_hbx/status/2104779296640467452) · Featured by [<span class="x-brand-icon" aria-hidden="true">𝕏</span> OpenBMB](https://x.com/OpenBMB/status/2105281510928458150), [<i class="fab fa-weixin" aria-hidden="true"></i> TsinghuaNLP](https://mp.weixin.qq.com/s/zsCju7erDq7clxlRubSwDg), [<i class="fab fa-weixin" aria-hidden="true"></i> OpenBMB](https://mp.weixin.qq.com/s/bsaWsCvD8RvftjlpAbVtKg), [<i class="fab fa-weixin" aria-hidden="true"></i> QingKeAI](https://mp.weixin.qq.com/s/nJIVmDqZv3MOzDa1ievetw) · [<i class="fab fa-zhihu" style="color:#0084FF" aria-hidden="true"></i> Zhihu](https://zhuanlan.zhihu.com/p/2088694902305640688)</small>
+  <small>▸[🤗 HF Daily Paper](https://huggingface.co/papers/2609.33803) · [<span class="x-brand-icon" aria-hidden="true">𝕏</span> 32k+ views](https://x.com/HBX_hbx/status/2104779296640467452) · Featured by [<span class="x-brand-icon" aria-hidden="true">𝕏</span> OpenBMB](https://x.com/OpenBMB/status/2105281510928458150), [<i class="fab fa-weixin" aria-hidden="true"></i> TsinghuaNLP](https://mp.weixin.qq.com/s/zsCju7erDq7clxlRubSwDg), [<i class="fab fa-weixin" aria-hidden="true"></i> OpenBMB](https://mp.weixin.qq.com/s/bsaWsCvD8RvftjlpAbVtKg), [<i class="fab fa-weixin" aria-hidden="true"></i> QingKeAI](https://mp.weixin.qq.com/s/nJIVmDqZv3MOzDa1ievetw) · [<i class="fab fa-zhihu" style="color:#0084FF" aria-hidden="true"></i> Zhihu](https://zhuanlan.zhihu.com/p/2088694902305640688)</small>
 
 - [Rethinking On-Policy Distillation of Large Language Models II: One Training Example](https://arxiv.org/pdf/2609.04172)<br>
   Zixuan Fu\*, **Bingxiang He**\*<sup>†‡</sup>, Yuxin Zuo\*<sup>†</sup>, Haohuan Huang\*, Jinqian Zhang, Ruhang Xiao, Cheng Qian, Qinyu Luo, Huan-ang Gao, Yudong Wang, Zhiyuan Liu, Ning Ding<sup>‡</sup>, Chaojun Xiao<sup>‡</sup><br>
@@ -239,21 +240,21 @@ If you are interested in collaboration, please feel free to reach out via e-mail
   - **RL**: a minimal, stable RL recipe landed as MiniCPM5's math & reasoning RL; diagnosing and fixing training collapse. [JustRL I](https://arxiv.org/pdf/2512.16649), [JustRL II](https://x.com/HBX_hbx/status/2097249861355933879)]
   - **OPD**: co-developed the OPD recipe, integrated into MiniCPM5 as the cross-domain model-merging mechanism. [Rethinking OPD I](https://arxiv.org/pdf/2604.13016), [Rethinking OPD II](https://arxiv.org/pdf/2609.04172)]
 
-- *2026.09 - present*, [DeepSeek AI](https://www.deepseek.com/), Beijing. Research Intern, post-training (MOPD).
+- *2026.09 - present*, [DeepSeek AI (深度求索)](https://www.deepseek.com/), Beijing. Research Intern, post-training (MOPD).
 
 <span class='anchor' id='projects'></span>
 
 # 🚀 Projects
 
-- *2026.04 - present*, [Thinking-Space](https://thinking-space.ai/), Co-Founder. <a href="https://github.com/Thinking-Space"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+- *2026.04 - present*, **Thinking-Space**, Founder. <a href="https://github.com/Thinking-Space"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a> <a href="https://thinking-space.ai"><i class="fas fa-globe" aria-hidden="true"></i> Homepage</a> 
   - Studying the foundations of language intelligence, and building agents on top of it.
-- *2026.11 - present*, [OpenRUA](https://openrua.ai/), Co-Founder. <a href="https://github.com/Open-RUA"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a>
+- *2026.11 - present*, **OpenRUA**, Co-Founder. <a href="https://github.com/Open-RUA"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a> <a href="https://openrua.ai"><i class="fas fa-globe" aria-hidden="true"></i> Homepage</a> 
   - Building the open foundations for agents that act in the physical world: harness, data, and training.
 
 <span class='anchor' id='honors-and-awards'></span>
 
 # 🎖 Honors and Awards
-* National Natural Science Foundation of China (NSFC) Youth Student Basic Research Project, PI (国家自然科学基金青年学生基础研究项目, ¥300,000), only 3 recipients in the Dept. of CST. *2026.12*
+* National Natural Science Foundation of China (NSFC) Youth Student Basic Research Project (国家自然科学基金青年学生基础研究项目, ¥300,000), only 3 recipients in the Dept. of CST. *2026.12*
 * 1984-Class Innovation Future Scholarship, First Prize, Dept. of CST, THU (Top 1). *2026.11*
 * TMLR Journal-to-Conference (J2C) Certification for [Rethinking OPD I](https://arxiv.org/pdf/2604.13016) (Top 10%). *2026.11*
 * EMNLP 2026 SAC Highlight Award for [CoDI](https://arxiv.org/pdf/2610.25749) (Oral, ~Top 0.13%). *2026.10*
