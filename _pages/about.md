@@ -51,41 +51,42 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 </style>
 <ul class="news-list" aria-label="Recent news">
   <li><em>2026.12</em>: &nbsp;🎉 Selected for the <strong>NSFC Youth Student Basic Research Project</strong> (国家自然科学基金青年学生基础研究项目, ¥300,000) — one of only 3 recipients in the Dept. of CST!</li>
-  <li><em>2026.11</em>: &nbsp;🎉 Honored to receive the 1984-Class Innovation Future Scholarship, First Prize, Dept. of CST, THU (Top 1)!</li>
+  <li><em>2026.11</em>: &nbsp;🎉 Honored to receive the 1984-Class Innovation Future Scholarship (Top 1), Dept. of CST!</li>
   <li><em>2026.11</em>: &nbsp;📣 <a href="https://thinking-space.ai/AutoRLBench/">AutoRLBench</a> has collected 50+ tasks and is still calling for contributions <a href="https://thinking-space.ai/AutoRLBench/blog.html">Blog</a></li>
   <li><em>2026.11</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2604.13016">Rethinking OPD I</a> received the TMLR <strong>Journal-to-Conference (J2C) Certification</strong></li>
-  <li><em>2026.11</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2611.01560">uni-robot-agent</a> released at arXiv — a unified harness for robot-use agents with open-weight models <a href="https://github.com/Open-RUA/uni-robot-agent">GitHub</a> <a href="https://uni-robot-agent.com">Website</a></li>
+  <li><em>2026.11</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2611.01560">uni-robot-agent</a> released at arXiv — a unified harness for robot-use agents with open-weight models <a href="https://github.com/Open-RUA/uni-robot-agent"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a> <a href="https://uni-robot-agent.com">Website</a></li>
   <li><em>2026.10</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2610.25749">CoDI</a> accepted by EMNLP 2026 as <strong>Oral</strong> with <strong>SAC Highlight Award</strong></li>
   <li><em>2026.10</em>: &nbsp;🎉 Selected for the CAST Young Scientific and Technological Talent Development Program (中国科协青年科技人才培育工程博士生专项计划)</li>
-  <li><em>2026.10</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2610.22194">AutoSFT</a> released at arXiv <a href="https://github.com/Thinking-Space/AutoSFT">GitHub</a></li>
-  <li><em>2026.10</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2604.13016">Rethinking OPD I</a> accepted by TMLR <a href="https://github.com/Thinking-Space/Rethinking-OPD">GitHub</a></li>
+  <li><em>2026.10</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2610.22194">AutoSFT</a> released at arXiv <a href="https://github.com/Thinking-Space/AutoSFT"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2026.10</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2604.13016">Rethinking OPD I</a> accepted by TMLR <a href="https://github.com/Thinking-Space/Rethinking-OPD"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
   <li><em>2026.10</em>: &nbsp;🎉 Attending <a href="https://2026.emnlp.org/">EMNLP 2026</a> in Budapest, Hungary — let's chat!</li>
-  <li><em>2026.09</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2609.33803">Diffusion Reward Models</a> released at arXiv <a href="https://github.com/thunlp/DRM">GitHub</a></li>
-  <li><em>2026.09</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2609.04172">Rethinking OPD II: One-Shot OPD</a> released at arXiv <a href="https://github.com/Thinking-Space/One-Shot-OPD">GitHub</a></li>
-  <li><em>2026.09</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2609.00787">StudyBench</a> released at arXiv and accepted by EMNLP 2026 <a href="https://github.com/thunlp/StudyBench">GitHub</a></li>
-  <li><em>2026.08</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2608.14441">PACE-Bench</a> released at arXiv and accepted by EMNLP 2026 <a href="https://github.com/thunlp/PACE-Bench">GitHub</a></li>
+  <li><em>2026.09</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2609.33803">Diffusion Reward Models</a> released at arXiv <a href="https://github.com/thunlp/DRM"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2026.09</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2609.04172">Rethinking OPD II: One-Shot OPD</a> released at arXiv <a href="https://github.com/Thinking-Space/One-Shot-OPD"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2026.09</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2609.00787">StudyBench</a> released at arXiv and accepted by EMNLP 2026 <a href="https://github.com/thunlp/StudyBench"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2026.08</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2608.14441">PACE-Bench</a> released at arXiv and accepted by EMNLP 2026 <a href="https://github.com/thunlp/PACE-Bench"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
   <li><em>2026.07</em>: &nbsp;🎉 Selected for the <a href="https://www.cie.org.cn/list_43/16649.html">CIE-Tencent Doctoral Research Incentive Project</a> (中国电子学会-腾讯大模型博士生科研激励计划，44 recipients nationwide)!</li>
   <li><em>2026.06</em>: &nbsp;🎉 Honored to be one of <a href="https://mp.weixin.qq.com/s/VwzvuyToY79B2DtWmenjVQ">Qingyuan InnoVibe 2026's Most Promising Rising Academic Stars</a> (25 Winners Nationwide)!</li>
-  <li><em>2026.06</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2606.24530">NatureBench</a> released at arXiv <a href="https://github.com/FrontisAI/NatureBench">GitHub</a> <a href="https://frontisai.github.io/NatureBench">Leaderboard</a></li>
+  <li><em>2026.06</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2606.24530">NatureBench</a> released at arXiv <a href="https://github.com/FrontisAI/NatureBench"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a> <a href="https://frontisai.github.io/NatureBench">Leaderboard</a></li>
   <li><em>2026.05</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2604.13016">Rethinking OPD I</a> accepted by ICML 2026 FoGen Workshop, see you in Seoul! BTW metrics are merged into <a href="https://github.com/verl-project/verl/pull/6469">veRL</a>.</li>
   <li><em>2026.05</em>: &nbsp;🎉 Honored to be recognized as a Gold Reviewer of ICML 2026 (Top 25%)!</li>
-  <li><em>2026.05</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2602.02979">CPMobius</a> accepted by ICML 2026 <a href="https://github.com/thunlp/CPMobius">GitHub</a></li>
-  <li><em>2026.04</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2604.13016">Rethinking OPD I</a> released at arXiv <a href="https://github.com/thunlp/OPD">GitHub</a></li>
-  <li><em>2026.02</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2603.08660">Unsupervised RLVR</a> accepted by ICLR 2026 <a href="https://github.com/PRIME-RL/TTRL/tree/urlvr-dev">GitHub</a></li>
-  <li><em>2025.12</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2512.16649">JustRL</a> accepted by ICLR 2026 Blog Track <a href="https://github.com/thunlp/JustRL">GitHub</a></li>
-  <li><em>2025.10</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2510.01932">Veri-R1</a> released at arXiv <a href="https://github.com/H0key-22/Veri-R1">GitHub</a></li>
-  <li><em>2025.09</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2509.18154">MiniCPM-V 4.5</a> accepted by CVPR 2026 <a href="https://github.com/OpenBMB/MiniCPM-V">GitHub</a></li>
-  <li><em>2025.09</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2509.08827">Survey of RL for LRM</a> released at arXiv <a href="https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs">GitHub</a></li>
+  <li><em>2026.05</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2602.02979">CPMobius</a> accepted by ICML 2026 <a href="https://github.com/thunlp/CPMobius"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2026.04</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2604.13016">Rethinking OPD I</a> released at arXiv <a href="https://github.com/thunlp/OPD"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2026.02</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2603.08660">Unsupervised RLVR</a> accepted by ICLR 2026 <a href="https://github.com/PRIME-RL/TTRL/tree/urlvr-dev"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2025.12</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2512.16649">JustRL</a> accepted by ICLR 2026 Blog Track <a href="https://github.com/thunlp/JustRL"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2025.10</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2510.01932">Veri-R1</a> released at arXiv <a href="https://github.com/H0key-22/Veri-R1"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2025.09</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2509.18154">MiniCPM-V 4.5</a> accepted by CVPR 2026 <a href="https://github.com/OpenBMB/MiniCPM-V"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2025.09</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2509.08827">Survey of RL for LRM</a> released at arXiv <a href="https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
   <li><em>2025.07</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2504.03612">AIR</a> accepted by COLM 2025</li>
-  <li><em>2025.06</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2506.07900">MiniCPM4</a> released at arXiv <a href="https://github.com/openbmb/minicpm">GitHub</a></li>
-  <li><em>2025.05</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2412.13549">EscapeBench</a> accepted by ACL 2025 <a href="https://github.com/qiancheng0/EscapeBench">GitHub</a></li>
-  <li><em>2025.05</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2406.11721">Dynamics of Zero-Shot Generalization</a> accepted by ACL 2025 <a href="https://github.com/thunlp/Dynamics-of-Zero-Shot-Generalization">GitHub</a></li>
-  <li><em>2025.02</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2502.01456">PRIME</a> released at arXiv <a href="https://github.com/PRIME-RL/PRIME">GitHub</a></li>
-  <li><em>2024.05</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2402.09205">Tell Me More</a> accepted by ACL 2024 <a href="https://github.com/OpenBMB/Tell_Me_More">GitHub</a></li>
-  <li><em>2024.05</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2310.01377">UltraFeedback</a> accepted by ICML 2024 <a href="https://github.com/OpenBMB/UltraFeedback">GitHub</a></li>
-  <li><em>2023.10</em>: &nbsp;🎉 Our work on <a href="https://aclanthology.org/2023.emnlp-main.463">LLM-generated Text Detection</a> is accepted by EMNLP 2023 <a href="https://github.com/thunlp/LLM-generated-text-detection">GitHub</a></li>
-  <li><em>2022.09</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2206.08514">OpenBackdoor</a> accepted by NeurIPS Datasets &amp; Benchmarks 2022 <strong>(Spotlight)</strong> <a href="https://github.com/thunlp/OpenBackdoor">GitHub</a></li>
+  <li><em>2025.06</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2506.07900">MiniCPM4</a> released at arXiv <a href="https://github.com/openbmb/minicpm"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2025.05</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2412.13549">EscapeBench</a> accepted by ACL 2025 <a href="https://github.com/qiancheng0/EscapeBench"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2025.05</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2406.11721">Dynamics of Zero-Shot Generalization</a> accepted by ACL 2025 <a href="https://github.com/thunlp/Dynamics-of-Zero-Shot-Generalization"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2025.02</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2502.01456">PRIME</a> released at arXiv <a href="https://github.com/PRIME-RL/PRIME"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2024.05</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2402.09205">Tell Me More</a> accepted by ACL 2024 <a href="https://github.com/OpenBMB/Tell_Me_More"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2024.05</em>: &nbsp;🔥 <a href="https://arxiv.org/pdf/2310.01377">UltraFeedback</a> accepted by ICML 2024 <a href="https://github.com/OpenBMB/UltraFeedback"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2023.10</em>: &nbsp;🎉 Our work on <a href="https://aclanthology.org/2023.emnlp-main.463">LLM-generated Text Detection</a> is accepted by EMNLP 2023 <a href="https://github.com/thunlp/LLM-generated-text-detection"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
+  <li><em>2022.09</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2206.08514">OpenBackdoor</a> accepted by NeurIPS Datasets &amp; Benchmarks 2022 <strong>(Spotlight)</strong> <a href="https://github.com/thunlp/OpenBackdoor"><i class="fab fa-github" aria-hidden="true"></i> GitHub</a></li>
 </ul>
+
 
 
 
@@ -100,99 +101,99 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 
 - [AutoRLBench: Can AI Agents Diagnose and Repair RL Training Failures?](https://thinking-space.ai/AutoRLBench/)<br>
   **Bingxiang He**<sup>†</sup> and the AutoRLBench Team<br>
-  [[Blog]](https://thinking-space.ai/AutoRLBench/blog.html) [[GitHub]](https://github.com/Thinking-Space/AutoRLBench) [[Contribute]](https://thinking-space.ai/AutoRLBench/contribute.html)
+  [[Blog]](https://thinking-space.ai/AutoRLBench/blog.html) [<i class="fab fa-github" aria-hidden="true"></i> GitHub](https://github.com/Thinking-Space/AutoRLBench) [[Contribute]](https://thinking-space.ai/AutoRLBench/contribute.html)
 
-  <small>▸[[Thread on X]](https://x.com/HBX_hbx/status/2123058076014272788) · Featured by [Zhihu Frontier](https://x.com/ZhihuFrontier/status/2123267374258536930) (X), [OpenBMB](https://mp.weixin.qq.com/s/-y6A_iDgIwJ2qVXxvf5M_Q), [TsinghuaNLP](https://mp.weixin.qq.com/s/H2ffRSw1crnmPNPwx0_XdA), [GAIR DAO](https://mp.weixin.qq.com/s/vLofmaxMiJd77bGxG9ufcA), [BAAI](https://mp.weixin.qq.com/s/Rq2zm9hTKfygcwtCeDq6GQ), [AI TIME](https://mp.weixin.qq.com/s/Gm8k-pw7ouoh4zo8u3xSIw), [QingKeAI](https://mp.weixin.qq.com/s/AxMY4AcUiOYj1N_mEmQqOg) ([2nd](https://mp.weixin.qq.com/s/KEtnFpMXUcJIx4uTeZ9GMQ)), and 3 more ([1](https://mp.weixin.qq.com/s/-zqj2AOetb7iTBqevRuXgA), [2](https://mp.weixin.qq.com/s/Sh1NlOqbWKuSC4sbkMudOg), [3](https://mp.weixin.qq.com/s/GMwkLVlWGL8_HNmadTrs2w))</small>
+  <small>▸[[Thread on X]](https://x.com/HBX_hbx/status/2123058076014272788) · Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> Zhihu Frontier](https://x.com/ZhihuFrontier/status/2123267374258536930), [<i class="fab fa-weixin" aria-hidden="true"></i> OpenBMB](https://mp.weixin.qq.com/s/-y6A_iDgIwJ2qVXxvf5M_Q), [TsinghuaNLP](https://mp.weixin.qq.com/s/H2ffRSw1crnmPNPwx0_XdA), [GAIR DAO](https://mp.weixin.qq.com/s/vLofmaxMiJd77bGxG9ufcA), [BAAI](https://mp.weixin.qq.com/s/Rq2zm9hTKfygcwtCeDq6GQ), [AI TIME](https://mp.weixin.qq.com/s/Gm8k-pw7ouoh4zo8u3xSIw), [QingKeAI](https://mp.weixin.qq.com/s/AxMY4AcUiOYj1N_mEmQqOg) ([2nd](https://mp.weixin.qq.com/s/KEtnFpMXUcJIx4uTeZ9GMQ)), and 3 more ([1](https://mp.weixin.qq.com/s/-zqj2AOetb7iTBqevRuXgA), [2](https://mp.weixin.qq.com/s/Sh1NlOqbWKuSC4sbkMudOg), [3](https://mp.weixin.qq.com/s/GMwkLVlWGL8_HNmadTrs2w))</small>
 
 - [Democratizing Robot-Use Agents: A Unified Harness with Open Models](https://arxiv.org/pdf/2611.01560)<br>
   Jiarui Yuan\*, Yuxin Zuo\*<sup>†</sup>, Xiaoyu Huang\*<sup>†</sup>, Wenbo Zhang\*, Kwanyoung Park\*, Junlin Yang\*, Tianxiang Zhang\*, Ruoqu Chen\*, Yutao Ouyang\*, **Bingxiang He**\*, Xingtai Lv\*, Hongjin Wu\*, Jiajun Liu, Jiahao Zhao, Tianwei Luo, Haozhan Li, Cheng Qian, Jiaxin Ge, Huan-ang Gao, Kaisen Yang, Jiaqi Deng, Qixin Xu, Siqiao Huang, Bowen Zhou, Mengdi Xu, Zhiyuan Liu, Pieter Abbeel, Ning Ding<br>
-  *Submitted to CVPR 2027* [[HF Paper]](https://huggingface.co/papers/2611.01560) [[GitHub 600+ Stars]](https://github.com/Open-RUA/uni-robot-agent) [[Website]](https://uni-robot-agent.com) [[Blog]](https://openrua.ai/uni-robot-agent)
+  *Submitted to CVPR 2027* [[HF Paper]](https://huggingface.co/papers/2611.01560) [<i class="fab fa-github" aria-hidden="true"></i> GitHub 600+ Stars](https://github.com/Open-RUA/uni-robot-agent) [[Website]](https://uni-robot-agent.com) [[Blog]](https://openrua.ai/uni-robot-agent)
 
   <small>▸[[112k+ views on X]](https://x.com/zuo_yuxin/status/2117635294115795134) · Featured on X by [QwenDevelopers](https://x.com/qwendevs/status/2117644199860601297), [Xiaoyu Huang](https://x.com/x_h_ucb/status/2117672915042959409), [Susu](https://x.com/NFT_Chen/status/2117672156746424381), [Shuai Bai](https://x.com/shuai_bai_/status/2117923246263927231), [ModelScope](https://x.com/ModelScope2022/status/2117635714313802099), [Zhihu Frontier](https://x.com/ZhihuFrontier/status/2118300574915739927) · on WeChat by [TsinghuaNLP](https://mp.weixin.qq.com/s/Qne6wB2EpdcQi9dm16qXeg), [Synced](https://mp.weixin.qq.com/s/_CWa2_CbkfSKD9jSe7l11A), [QingKeAI](https://mp.weixin.qq.com/s/bfpdoe2LOY6P_DbSJCqr_A), and 8 more ([1](https://mp.weixin.qq.com/s/mdF2MZN7RURdU0MvEAfD5A), [2](https://mp.weixin.qq.com/s/nwa5NivgnLt1GOcOlmS7FA), [3](https://mp.weixin.qq.com/s/lCVF3NBWTpAtxNWgvWGP4A), [4](https://mp.weixin.qq.com/s/8r0fjUuxpWHktD9lbkK_MQ), [5](https://mp.weixin.qq.com/s/rZFFOZXA_gwL20sTyJ9N3w), [6](https://mp.weixin.qq.com/s/Qm0pmkfNGqlqmG0H7cct3A), [7](https://mp.weixin.qq.com/s/igroUZejbgseJHiUr0b_eg), [8](https://mp.weixin.qq.com/s/n6e6060w_2Pg78MToFNx9w))</small>
 
 - [Cognitively Decoupled Meta-Induction for Out-of-Distribution Generalization](https://arxiv.org/pdf/2610.25749)<br>
   Yuqian Wang, Yuanzheng Wang, Chaojun Xiao<sup>‡</sup>, Ke Xu, **Bingxiang He**, Jinghan Tan, Zijun Chen, Lu Chen<sup>‡</sup>, Yi-Xin Huo, Maosong Sun<sup>‡</sup><br>
-  *EMNLP 2026 **Oral**, **SAC Highlight Award (~Top 0.13%)*** [[GitHub]](https://github.com/Yuqian-Wang2277/codi-meta-induction)
+  *EMNLP 2026 **Oral**, **SAC Highlight Award (~Top 0.13%)*** [<i class="fab fa-github" aria-hidden="true"></i> GitHub](https://github.com/Yuqian-Wang2277/codi-meta-induction)
 
 - [AutoSFT: An Agentic System for Automated Data Research in Supervised Fine-Tuning](https://arxiv.org/pdf/2610.22194)<br>
   **Bingxiang He**\*<sup>†</sup>, Pengqi Sun\*, Shihao Peng\*, Shaoxuan Li\*, Huiyu Xiao\*, Hongjian Shi\*, Zixuan Fu\*, Ziqing Qiao\*, Yuxin Zuo\*<sup>†</sup>, Cheng Qian, Xinqiang Yu, Jiayi Li, Xiusi Chen, Yizhen Song, Xiangyang Wang, Iofai Lei, Yudong Wang, Ning Ding, Zhiyuan Liu, Xiaozhi Wang<sup>‡</sup>, Chaojun Xiao<sup>‡</sup><br>
-  *Preprint* [[GitHub]](https://github.com/Thinking-Space/AutoSFT)
+  *Preprint* [<i class="fab fa-github" aria-hidden="true"></i> GitHub](https://github.com/Thinking-Space/AutoSFT)
 
-  <small>▸[[HF Daily Paper]](https://huggingface.co/papers/2610.22194) · [[Thread on X]](https://x.com/HBX_hbx/status/2110969562271482355) · [[RSI AMA]](https://qingkeai.online/blog/2026-RSI) · Featured by [OpenBMB](https://mp.weixin.qq.com/s/nM_MQZ0b89UMpKozL4nbhA), [TsinghuaNLP](https://mp.weixin.qq.com/s/Aa8nNq0QWXK0sLFmd4E6IA)</small>
+  <small>▸[[HF Daily Paper]](https://huggingface.co/papers/2610.22194) · [[Thread on X]](https://x.com/HBX_hbx/status/2110969562271482355) · [[RSI AMA]](https://qingkeai.online/blog/2026-RSI) · Featured by [<i class="fab fa-weixin" aria-hidden="true"></i> OpenBMB](https://mp.weixin.qq.com/s/nM_MQZ0b89UMpKozL4nbhA), [TsinghuaNLP](https://mp.weixin.qq.com/s/Aa8nNq0QWXK0sLFmd4E6IA)</small>
 
 - [Diffusion Reward Models](https://arxiv.org/pdf/2609.33803)<br>
   Xiangyang Wang\*, **Bingxiang He**\*<sup>‡</sup>, Zeyuan Liu, Jiaze Wang, Ziqing Qiao, Yuxin Zuo, Tianyu Yu, Qianyu Chen, Huan-ang Gao, Cheng Qian, Wenbin Zhang, Ran Li, Youbang Sun, Ning Ding, Yuanchun Shi, Zhiyuan Liu, Chaojun Xiao<sup>‡</sup>, Chun Yu<sup>‡</sup><br>
-  *Preprint* [[GitHub]](https://github.com/thunlp/DRM) [[HF Model]](https://huggingface.co/Teburile/DRM)
+  *Preprint* [<i class="fab fa-github" aria-hidden="true"></i> GitHub](https://github.com/thunlp/DRM) [[HF Model]](https://huggingface.co/Teburile/DRM)
 
-  <small>▸[[HF Paper]](https://huggingface.co/papers/2609.33803) · [[32k+ views on X]](https://x.com/HBX_hbx/status/2104779296640467452) · Featured by [OpenBMB](https://x.com/OpenBMB/status/2105281510928458150) (X), [TsinghuaNLP](https://mp.weixin.qq.com/s/zsCju7erDq7clxlRubSwDg), [OpenBMB](https://mp.weixin.qq.com/s/bsaWsCvD8RvftjlpAbVtKg), [QingKeAI](https://mp.weixin.qq.com/s/nJIVmDqZv3MOzDa1ievetw) · [Zhihu](https://zhuanlan.zhihu.com/p/2088694902305640688)</small>
+  <small>▸[[HF Paper]](https://huggingface.co/papers/2609.33803) · [[32k+ views on X]](https://x.com/HBX_hbx/status/2104779296640467452) · Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> OpenBMB](https://x.com/OpenBMB/status/2105281510928458150), [<i class="fab fa-weixin" aria-hidden="true"></i> TsinghuaNLP](https://mp.weixin.qq.com/s/zsCju7erDq7clxlRubSwDg), [OpenBMB](https://mp.weixin.qq.com/s/bsaWsCvD8RvftjlpAbVtKg), [QingKeAI](https://mp.weixin.qq.com/s/nJIVmDqZv3MOzDa1ievetw) · [Zhihu](https://zhuanlan.zhihu.com/p/2088694902305640688)</small>
 
 - [Rethinking On-Policy Distillation of Large Language Models II: One Training Example](https://arxiv.org/pdf/2609.04172)<br>
   Zixuan Fu\*, **Bingxiang He**\*<sup>†‡</sup>, Yuxin Zuo\*<sup>†</sup>, Haohuan Huang\*, Jinqian Zhang, Ruhang Xiao, Cheng Qian, Qinyu Luo, Huan-ang Gao, Yudong Wang, Zhiyuan Liu, Ning Ding<sup>‡</sup>, Chaojun Xiao<sup>‡</sup><br>
-  *Preprint* [[GitHub 100+ Stars]](https://github.com/Thinking-Space/One-Shot-OPD)
+  *Preprint* [<i class="fab fa-github" aria-hidden="true"></i> GitHub 100+ Stars](https://github.com/Thinking-Space/One-Shot-OPD)
 
-  <small>▸[[100+ upvotes on HF Daily Papers]](https://huggingface.co/papers/2609.04172) · [[19.4k+ views on X]](https://x.com/HBX_hbx/status/2095716853196747175) · Featured by [alphaXiv](https://x.com/askalphaxiv/status/2096250248423231596), [Zen with AI](https://x.com/Zen_with_AI/status/2096272166174269895), [TuringPost](https://x.com/TheTuringPost/status/2097624353076658179), [Andriy Burkov](https://x.com/burkov/status/2096384426313957483), [HuggingPapers](https://x.com/HuggingPapers/status/2096088806126489776), [QingKeAI](https://mp.weixin.qq.com/s/4Dpb8qQ3rouHO4o2ptR6NA), [Synced](https://mp.weixin.qq.com/s/7wS7MTUoPni_yyMx3mja-g), [Zhihu](https://zhuanlan.zhihu.com/p/2079700159114507443), [TsinghuaNLP](https://mp.weixin.qq.com/s/ZcAZ8QL_QTIAxUepKaEpSA), [OpenBMB](https://mp.weixin.qq.com/s/eChkqqtdmg1lRIz1I95kbA)</small>
+  <small>▸[[100+ upvotes on HF Daily Papers]](https://huggingface.co/papers/2609.04172) · [[19.4k+ views on X]](https://x.com/HBX_hbx/status/2095716853196747175) · Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> alphaXiv](https://x.com/askalphaxiv/status/2096250248423231596), [Zen with AI](https://x.com/Zen_with_AI/status/2096272166174269895), [TuringPost](https://x.com/TheTuringPost/status/2097624353076658179), [Andriy Burkov](https://x.com/burkov/status/2096384426313957483), [HuggingPapers](https://x.com/HuggingPapers/status/2096088806126489776), [<i class="fab fa-weixin" aria-hidden="true"></i> QingKeAI](https://mp.weixin.qq.com/s/4Dpb8qQ3rouHO4o2ptR6NA), [Synced](https://mp.weixin.qq.com/s/7wS7MTUoPni_yyMx3mja-g), [Zhihu](https://zhuanlan.zhihu.com/p/2079700159114507443), [TsinghuaNLP](https://mp.weixin.qq.com/s/ZcAZ8QL_QTIAxUepKaEpSA), [OpenBMB](https://mp.weixin.qq.com/s/eChkqqtdmg1lRIz1I95kbA)</small>
 
 - [PACE-Bench: Benchmarking Physics Adaptation via Code Evolution in Dynamic Environments](https://arxiv.org/pdf/2608.14441)<br>
   Yuhao Zhan\*, **Bingxiang He**\*, Zecong Tang, Chaojun Xiao<sup>‡</sup><br>
-  *EMNLP 2026 Findings* [[Project Page]](https://thunlp.github.io/PACE-Bench) [[GitHub]](https://github.com/thunlp/PACE-Bench) [[HF Benchmark]](https://huggingface.co/datasets/YuhaoZhan/PACE-Bench)
+  *EMNLP 2026 Findings* [[Project Page]](https://thunlp.github.io/PACE-Bench) [<i class="fab fa-github" aria-hidden="true"></i> GitHub](https://github.com/thunlp/PACE-Bench) [[HF Benchmark]](https://huggingface.co/datasets/YuhaoZhan/PACE-Bench)
 
   <small>▸[[HF Daily Paper]](https://huggingface.co/papers/2608.14441) · [[3k+ views on X]](https://x.com/YuhaoZhan6/status/2089717175955407057) · Featured by [[TsinghuaNLP]](https://mp.weixin.qq.com/s/NB7xRUCEdFmlkvysVuAVrA), [[OpenBMB]](https://mp.weixin.qq.com/s/uG1nxUFzQhVo5CTrlSsE6g) </small>
 
 - [StudyBench: Can Self-Evolution Squeeze Textbooks for Olympiad Capability?](https://arxiv.org/pdf/2609.00787)<br>
   Yinghao Chen\*, Zixi Chen\*, **Bingxiang He**\*<sup>‡</sup>, Ziqing Qiao, Huan-ang Gao, Yinuo Xu, Yuxin Zuo, Zeyuan Liu, Yuhao Zhan, Chaojun Xiao<sup>‡</sup><br>
-  *EMNLP 2026 Findings* [[GitHub]](https://github.com/thunlp/StudyBench)
+  *EMNLP 2026 Findings* [<i class="fab fa-github" aria-hidden="true"></i> GitHub](https://github.com/thunlp/StudyBench)
 
-  <small>▸[[HF Daily Paper]](https://huggingface.co/papers/2609.00787) · [[Thread on X]](https://x.com/cyhlss2004/status/2097861521212924053) · Featured by [OpenBMB](https://mp.weixin.qq.com/s/NeVbBlpKVIzWGcSaCK7BmA), [TsinghuaNLP](https://mp.weixin.qq.com/s/fS_7KPNjvQp3NYeCpBxNsA)</small>
+  <small>▸[[HF Daily Paper]](https://huggingface.co/papers/2609.00787) · [[Thread on X]](https://x.com/cyhlss2004/status/2097861521212924053) · Featured by [<i class="fab fa-weixin" aria-hidden="true"></i> OpenBMB](https://mp.weixin.qq.com/s/NeVbBlpKVIzWGcSaCK7BmA), [TsinghuaNLP](https://mp.weixin.qq.com/s/fS_7KPNjvQp3NYeCpBxNsA)</small>
 
 - [CPMobius: Iterative Coach-Player Reasoning for Data-Free Reinforcement Learning](https://arxiv.org/pdf/2602.02979)<br>
   Ran Li\*, Zeyuan Liu\*, Yinghao Chen, **Bingxiang He**, Jiarui Yuan, Zixuan Fu, Weize Chen, Jinyi Hu, Zhiyuan Liu<sup>‡</sup>, Maosong Sun<br>
-  *ICML 2026* [[GitHub]](https://github.com/thunlp/CPMobius)<br>
-  <small>▸ Featured by [Tsinghua University](https://x.com/Tsinghua_Uni/status/2079522074490519928) (X), [Tsinghua University](https://www.linkedin.com/posts/ai-innovativetsinghua-icml-share-7485578528025890816-q1Z4/) (LinkedIn), [OpenBMB](https://mp.weixin.qq.com/s/hlfHG8nfteAVdfpO3ocXtQ)</small>
+  *ICML 2026* [<i class="fab fa-github" aria-hidden="true"></i> GitHub](https://github.com/thunlp/CPMobius)<br>
+  <small>▸ Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> Tsinghua University](https://x.com/Tsinghua_Uni/status/2079522074490519928), [Tsinghua University](https://www.linkedin.com/posts/ai-innovativetsinghua-icml-share-7485578528025890816-q1Z4/), [<i class="fab fa-weixin" aria-hidden="true"></i> OpenBMB](https://mp.weixin.qq.com/s/hlfHG8nfteAVdfpO3ocXtQ)</small>
 
 - [Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe](https://arxiv.org/pdf/2604.13016)<br>
   Yaxuan Li\*, Yuxin Zuo\*<sup>†</sup>, **Bingxiang He**\*<sup>†</sup>, Jinqian Zhang, Chaojun Xiao<sup>‡</sup>, Cheng Qian, Tianyu Yu, Huan-ang Gao, Wenkai Yang, Zhiyuan Liu<sup>‡</sup>, Ning Ding<sup>‡</sup><br>
   *TMLR **Journal-to-Conference (J2C) Certification (Top 10%)**, ICML 2026 FoGen Workshop* [[GitHub 1k+ Stars](https://github.com/Thinking-Space/Rethinking-OPD)]<br>
-  <small>▸ Adopted by [ModelBest (MiniCPM5)](https://github.com/OpenBMB/MiniCPM/tree/minicpm5#what-does-rl--opd-bring) and [ByteDance Seed's veRL](https://github.com/verl-project/verl/pull/6469) · [#1 on HF Daily Papers](https://huggingface.co/papers/2604.13016) · [19k+ views on X](https://x.com/HBX_hbx/status/2044464414829777354) · Featured by [AK](https://x.com/_akhaliq/status/2044444138582466652), [TuringPost](https://x.com/TheTuringPost/status/2046710304999104954), [QingKeAI](https://mp.weixin.qq.com/s/kBPunQnTnp2GEU3DbZRYGQ), [Synced](https://mp.weixin.qq.com/s/uUGZc2sireEyCJg8Q200aw), [OpenBMB](https://mp.weixin.qq.com/s/x32CJozGUhl9RKm0BiaciA), [TsinghuaNLP](https://mp.weixin.qq.com/s/vbt3JkS782byAzYPhC7NRw)</small>
+  <small>▸ Adopted by [ModelBest (MiniCPM5)](https://github.com/OpenBMB/MiniCPM/tree/minicpm5#what-does-rl--opd-bring) and [ByteDance Seed's veRL](https://github.com/verl-project/verl/pull/6469) · [#1 on HF Daily Papers](https://huggingface.co/papers/2604.13016) · [19k+ views on X](https://x.com/HBX_hbx/status/2044464414829777354) · Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> AK](https://x.com/_akhaliq/status/2044444138582466652), [TuringPost](https://x.com/TheTuringPost/status/2046710304999104954), [<i class="fab fa-weixin" aria-hidden="true"></i> QingKeAI](https://mp.weixin.qq.com/s/kBPunQnTnp2GEU3DbZRYGQ), [Synced](https://mp.weixin.qq.com/s/uUGZc2sireEyCJg8Q200aw), [OpenBMB](https://mp.weixin.qq.com/s/x32CJozGUhl9RKm0BiaciA), [TsinghuaNLP](https://mp.weixin.qq.com/s/vbt3JkS782byAzYPhC7NRw)</small>
 
 - [How Far Can Unsupervised RLVR Scale LLM Training?](https://arxiv.org/pdf/2603.08660)<br>
   **Bingxiang He**\*, Yuxin Zuo\*, Zeyuan Liu\*, Shangziqi Zhao\*, Zixuan Fu, Junlin Yang, Cheng Qian, Kaiyan Zhang, Yuchen Fan, Ganqu Cui, Xiusi Chen, Youbang Sun, Xingtai Lv, Xuekai Zhu, Li Sheng, Ran Li, Huan-ang Gao, Yuchen Zhang, Bowen Zhou<sup>‡</sup>, Zhiyuan Liu<sup>‡</sup>, Ning Ding<sup>‡</sup><br>
-  *ICLR 2026* [[GitHub 1k+ Stars]](https://github.com/PRIME-RL/TTRL/tree/urlvr-dev)<br>
-  <small>▸ [#3 on HF Daily Papers](https://huggingface.co/papers/2603.08660) · [10k+ views on X](https://x.com/HBX_hbx/status/2031406636930338828) · Featured by [AK](https://x.com/_akhaliq/status/2031390379388350507), [TuringPost](https://x.com/TheTuringPost/status/2033856658615767496), [HuggingPapers](https://x.com/HuggingPapers/status/2031406570366525729), [sheriyuo](https://x.com/sheriyuo/status/2061382777623519284), [Synced](https://mp.weixin.qq.com/s/W6v7E-Rm3vybbjn265Ev4w), [OpenBMB](https://mp.weixin.qq.com/s/oR73dIBt2bPhO8dQcjmBCQ), [TsinghuaNLP](https://mp.weixin.qq.com/s/ovfQfgvbwS42RMemx6kyLQ)</small>
+  *ICLR 2026* [<i class="fab fa-github" aria-hidden="true"></i> GitHub 1k+ Stars](https://github.com/PRIME-RL/TTRL/tree/urlvr-dev)<br>
+  <small>▸ [#3 on HF Daily Papers](https://huggingface.co/papers/2603.08660) · [10k+ views on X](https://x.com/HBX_hbx/status/2031406636930338828) · Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> AK](https://x.com/_akhaliq/status/2031390379388350507), [TuringPost](https://x.com/TheTuringPost/status/2033856658615767496), [HuggingPapers](https://x.com/HuggingPapers/status/2031406570366525729), [sheriyuo](https://x.com/sheriyuo/status/2061382777623519284), [<i class="fab fa-weixin" aria-hidden="true"></i> Synced](https://mp.weixin.qq.com/s/W6v7E-Rm3vybbjn265Ev4w), [OpenBMB](https://mp.weixin.qq.com/s/oR73dIBt2bPhO8dQcjmBCQ), [TsinghuaNLP](https://mp.weixin.qq.com/s/ovfQfgvbwS42RMemx6kyLQ)</small>
 
 - [JustRL: Scaling a 1.5B LLM with a Simple RL Recipe](https://arxiv.org/pdf/2512.16649)<br>
   **Bingxiang He**, Zekai Qu, Zeyuan Liu, Yinghao Chen, Yuxin Zuo, Cheng Qian, Kaiyan Zhang, Weize Chen, Chaojun Xiao, Ganqu Cui, Ning Ding<sup>‡</sup>, Zhiyuan Liu<sup>‡</sup><br>
-  *ICLR 2026 Blog* [[Blog]](https://www.notion.so/JustRL-Scaling-a-1-5B-LLM-with-a-Simple-RL-Recipe-24f6198b0b6b80e48e74f519bfdaf0a8) [[GitHub 300+ Stars]](https://github.com/thunlp/JustRL)<br>
-  <small>▸ [30k+ HF downloads](https://huggingface.co/collections/hbx/justrl) · Adopted by [ModelBest (MiniCPM5)](https://github.com/OpenBMB/MiniCPM/tree/minicpm5#what-does-rl--opd-bring) · [64k+ views on X](https://x.com/HBX_hbx/status/1988474153436090776) · [100k+ views on Zhihu](https://www.zhihu.com/question/1987478921730613767) · Featured by [alphaXiv](https://x.com/askalphaxiv/status/2003196659426316294), [DAIR.AI](https://x.com/dair_ai/status/2004235730613371251), [Zhihu Frontier](https://x.com/ZhihuFrontier/status/2098362348029477077), [Synced](https://mp.weixin.qq.com/s/F4zvQfWusb-QetDi-ReErg), [TsinghuaNLP](https://mp.weixin.qq.com/s/J-_vndAFQwiWgnyS0AW4xQ), [QingKeAI](https://mp.weixin.qq.com/s/Ya6QHWQ5HKo-8XngAg3a7g)<br>▸ Follow-up work JustRL v2 promoted on X: [26k+ views](https://x.com/HBX_hbx/status/2097249861355933879), [OpenBMB](https://x.com/OpenBMB/status/2097308982071431543) (8.9k+), [sheriyuo](https://x.com/sheriyuo/status/2097274116843905353) (5.7k+), [Zhihu Frontier](https://x.com/ZhihuFrontier/status/2098365535033684278) (3.2k+)</small>
+  *ICLR 2026 Blog* [[Blog]](https://www.notion.so/JustRL-Scaling-a-1-5B-LLM-with-a-Simple-RL-Recipe-24f6198b0b6b80e48e74f519bfdaf0a8) [<i class="fab fa-github" aria-hidden="true"></i> GitHub 300+ Stars](https://github.com/thunlp/JustRL)<br>
+  <small>▸ [30k+ HF downloads](https://huggingface.co/collections/hbx/justrl) · Adopted by [ModelBest (MiniCPM5)](https://github.com/OpenBMB/MiniCPM/tree/minicpm5#what-does-rl--opd-bring) · [64k+ views on X](https://x.com/HBX_hbx/status/1988474153436090776) · [100k+ views on Zhihu](https://www.zhihu.com/question/1987478921730613767) · Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> alphaXiv](https://x.com/askalphaxiv/status/2003196659426316294), [DAIR.AI](https://x.com/dair_ai/status/2004235730613371251), [Zhihu Frontier](https://x.com/ZhihuFrontier/status/2098362348029477077), [<i class="fab fa-weixin" aria-hidden="true"></i> Synced](https://mp.weixin.qq.com/s/F4zvQfWusb-QetDi-ReErg), [TsinghuaNLP](https://mp.weixin.qq.com/s/J-_vndAFQwiWgnyS0AW4xQ), [QingKeAI](https://mp.weixin.qq.com/s/Ya6QHWQ5HKo-8XngAg3a7g)<br>▸ Follow-up work JustRL v2 promoted on X: [26k+ views](https://x.com/HBX_hbx/status/2097249861355933879), [OpenBMB](https://x.com/OpenBMB/status/2097308982071431543) (8.9k+), [sheriyuo](https://x.com/sheriyuo/status/2097274116843905353) (5.7k+), [Zhihu Frontier](https://x.com/ZhihuFrontier/status/2098365535033684278) (3.2k+)</small>
 
 - [MiniCPM-V 4.5: Cooking Efficient MLLMs via Architecture, Data, and Training Recipe](https://arxiv.org/pdf/2509.18154)<br>
   MiniCPM-V Team <br>
-  *CVPR 2026* [[GitHub 25k+ Stars]](https://github.com/OpenBMB/MiniCPM-V)<br>
-  <small>▸ [280k+ HF downloads/mo](https://huggingface.co/openbmb/MiniCPM-V-4_5) · Integrated into [llama.cpp](https://github.com/ggml-org/llama.cpp/pull/15575), [vLLM](https://github.com/vllm-project/vllm/pull/23586), [Ollama](https://github.com/ollama/ollama/pull/12078), [SGLang](https://github.com/sgl-project/sglang/pull/9610), [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory/pull/9022) · Featured by [OpenBMB](https://x.com/OpenBMB/status/1960407534784942247)</small>
+  *CVPR 2026* [<i class="fab fa-github" aria-hidden="true"></i> GitHub 25k+ Stars](https://github.com/OpenBMB/MiniCPM-V)<br>
+  <small>▸ [280k+ HF downloads/mo](https://huggingface.co/openbmb/MiniCPM-V-4_5) · Integrated into [llama.cpp](https://github.com/ggml-org/llama.cpp/pull/15575), [vLLM](https://github.com/vllm-project/vllm/pull/23586), [Ollama](https://github.com/ollama/ollama/pull/12078), [SGLang](https://github.com/sgl-project/sglang/pull/9610), [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory/pull/9022) · Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> OpenBMB](https://x.com/OpenBMB/status/1960407534784942247)</small>
 
 - [A Survey of Reinforcement Learning for Large Reasoning Models](https://arxiv.org/pdf/2509.08827)<br>
   Kaiyan Zhang\*<sup>†</sup>, Yuxin Zuo\*<sup>†</sup>, **Bingxiang He**\*, Youbang Sun\*, Runze Liu\*, Che Jiang\*, Yuchen Fan\*, Kai Tian\*, Guoli Jia\*, Pengfei Li\*, Yu Fu\*, Xingtai Lv\*, Yuchen Zhang\*, Sihang Zeng\*, Shang Qu\*, Haozhan Li\*, Shijie Wang\*, Yuru Wang\*, Xinwei Long, Fangfu Liu, Xiang Xu, Jiaze Ma, Xuekai Zhu, Ermo Hua, Yihao Liu, Zonglin Li, Huayu Chen, Xiaoye Qu, Yafu Li, Weize Chen, Zhenzhao Yuan, Junqi Gao, Dong Li, Zhiyuan Ma, Ganqu Cui, Zhiyuan Liu, Biqing Qi<sup>‡</sup>, Ning Ding<sup>‡</sup>, Bowen Zhou<sup>‡</sup><br>
-  *Preprint* [[GitHub 2.5k+ Stars]](https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs)<br>
-  <small>▸ [#1 on HF Daily Papers](https://huggingface.co/papers/2509.08827) · [150k+ views on X](https://x.com/omarsar0/status/1966147234954940705) · Featured by [elvis (DAIR.AI)](https://x.com/omarsar0/status/1966147234954940705), [TuringPost](https://x.com/TheTuringPost/status/1966619126186795489), [Synced](https://mp.weixin.qq.com/s/CkKlHplf-kO30L6B_ucv1g), [TsinghuaNLP](https://mp.weixin.qq.com/s/hudQhUp9j95Se35-rGxY2Q)</small>
+  *Preprint* [<i class="fab fa-github" aria-hidden="true"></i> GitHub 2.5k+ Stars](https://github.com/TsinghuaC3I/Awesome-RL-for-LRMs)<br>
+  <small>▸ [#1 on HF Daily Papers](https://huggingface.co/papers/2509.08827) · [150k+ views on X](https://x.com/omarsar0/status/1966147234954940705) · Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> elvis (DAIR.AI)](https://x.com/omarsar0/status/1966147234954940705), [TuringPost](https://x.com/TheTuringPost/status/1966619126186795489), [<i class="fab fa-weixin" aria-hidden="true"></i> Synced](https://mp.weixin.qq.com/s/CkKlHplf-kO30L6B_ucv1g), [TsinghuaNLP](https://mp.weixin.qq.com/s/hudQhUp9j95Se35-rGxY2Q)</small>
 
 - [NatureBench: Can Coding Agents Match the Published SOTA of Nature-Family Papers?](https://arxiv.org/pdf/2606.24530)<br>
   Yuru Wang\*, Lejun Cheng\*, Yuxin Zuo\*, Sihang Zeng, **Bingxiang He**, Che Jiang, Junlin Yang, Yuchong Wang, Kaikai Zhao, Weifeng Huang, Kai Tian, Zhenzhao Yuan, Jincheng Zhong, Weizhi Wang, Ning Ding, Bowen Zhou<sup>‡</sup>, Kaiyan Zhang<sup>‡</sup><br>
-  *Preprint* [[GitHub 120+ Stars]](https://github.com/FrontisAI/NatureBench) [[Data]](https://huggingface.co/datasets/FrontisAI/NatureBench) [[Leaderboard]](https://frontisai.github.io/NatureBench)<br>
-  <small>▸ [#2 on HF Daily Papers](https://huggingface.co/papers/2606.24530) · Featured by [TsinghuaC3I](https://mp.weixin.qq.com/s/k1yXiOGwznFmbvugjBvLOw)</small>
+  *Preprint* [<i class="fab fa-github" aria-hidden="true"></i> GitHub 120+ Stars](https://github.com/FrontisAI/NatureBench) [[Data]](https://huggingface.co/datasets/FrontisAI/NatureBench) [[Leaderboard]](https://frontisai.github.io/NatureBench)<br>
+  <small>▸ [#2 on HF Daily Papers](https://huggingface.co/papers/2606.24530) · Featured by [<i class="fab fa-weixin" aria-hidden="true"></i> TsinghuaC3I](https://mp.weixin.qq.com/s/k1yXiOGwznFmbvugjBvLOw)</small>
 
 - [AIR: A Systematic Analysis of Annotations, Instructions, and Response Pairs in Preference Dataset](https://arxiv.org/pdf/2504.03612)<br>
   **Bingxiang He**\*, Wenbin Zhang\*, Jiaxi Song, Cheng Qian, Zixuan Fu, Bowen Sun, Ning Ding, Haiwen Hong, Longtao Huang, Hui Xue, Ganqu Cui<sup>‡</sup>, Wanxiang Che<sup>‡</sup>, Zhiyuan Liu, Maosong Sun <br>
   *COLM 2025*<br>
-  <small>▸ [8k+ views on X](https://x.com/OpenBMB/status/2012179938388926679) · Featured by [Synced](https://mp.weixin.qq.com/s/sIpYVxFlrW76D2151p5Nbg), [TsinghuaNLP](https://mp.weixin.qq.com/s/jMFyZaIsdaodGMpIVQOo2w)</small>
+  <small>▸ [8k+ views on X](https://x.com/OpenBMB/status/2012179938388926679) · Featured by [<i class="fab fa-weixin" aria-hidden="true"></i> Synced](https://mp.weixin.qq.com/s/sIpYVxFlrW76D2151p5Nbg), [TsinghuaNLP](https://mp.weixin.qq.com/s/jMFyZaIsdaodGMpIVQOo2w)</small>
 
 - [MiniCPM4: Ultra-Efficient LLMs on End Devices](https://arxiv.org/pdf/2506.07900)<br>
   MiniCPM Team<br>
   *Preprint* [[GitHub 11.3k+ Stars](https://github.com/openbmb/minicpm)] [[HF Collection]](https://huggingface.co/collections/openbmb/minicpm-4-6841ab29d180257e940baa9b)<br>
-  <small>▸ Featured by [OpenBMB](https://x.com/OpenBMB/status/1930983161577754747) (18k+ views), [TsinghuaNLP](https://mp.weixin.qq.com/s/bgKUJRKKt72GB5xU_3QyAQ)</small>
+  <small>▸ Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> OpenBMB](https://x.com/OpenBMB/status/1930983161577754747) (18k+ views), [<i class="fab fa-weixin" aria-hidden="true"></i> TsinghuaNLP](https://mp.weixin.qq.com/s/bgKUJRKKt72GB5xU_3QyAQ)</small>
 
 - [Process Reinforcement through Implicit Rewards](https://arxiv.org/pdf/2502.01456)<br>
   Ganqu Cui\*, Lifan Yuan\*, Zefan Wang\*, Hanbin Wang\*, Yuchen Zhang\*, Jiacheng Chen\*, Wendi Li\*, **Bingxiang He\***, Yuchen Fan\*, Tianyu Yu\*, Qixin Xu\*, Weize Chen, Jiarui Yuan, Huayu Chen, Kaiyan Zhang, Xingtai Lv, Shuo Wang, Yuan Yao, Xu Han, Hao Peng, Yu Cheng, Zhiyuan Liu, Maosong Sun, Bowen Zhou, Ning Ding<br>
   *TMLR* [[Blog]](https://curvy-check-498.notion.site/Process-Reinforcement-through-Implicit-Rewards-15f4fcb9c42180f1b498cc9b2eaf896f) [[GitHub 1.9k+ Stars](https://github.com/PRIME-RL/PRIME)]<br>
-  <small>▸ [240k+ views on X](https://x.com/lifan__yuan/status/1874867809983033649) · Liked by John Schulman and reposted by Nathan Lambert · Featured by [QbitAI](https://mp.weixin.qq.com/s/s-DeQCAX1gth82YkABxLLA)</small>
+  <small>▸ [240k+ views on X](https://x.com/lifan__yuan/status/1874867809983033649) · Liked by John Schulman and reposted by Nathan Lambert · Featured by [<i class="fab fa-weixin" aria-hidden="true"></i> QbitAI](https://mp.weixin.qq.com/s/s-DeQCAX1gth82YkABxLLA)</small>
 
 - [EscapeBench: Pushing Language Models to Think Outside the Box](https://arxiv.org/pdf/2412.13549)<br>
   Cheng Qian, Peixuan Han, Qinyu Luo, **Bingxiang He**, Xiusi Chen, Yuji Zhang, Hongyi Du, Jiarui Yao, Xiaocheng Yang, Denghui Zhang, Yunzhu Li, Heng Ji<br>
@@ -205,12 +206,12 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 - [Tell Me More! Towards Implicit User Intention Understanding of Language Model Driven Agents](https://arxiv.org/pdf/2402.09205)<br>
   Cheng Qian\*, **Bingxiang He\***, Zhong Zhuang, Jia Deng, Yujia Qin, Xin Cong, Zhong Zhang, Jie Zhou, Yankai Lin, Zhiyuan Liu, Maosong Sun<br>
   *ACL 2024 Main* [[GitHub](https://github.com/HBX-hbx/Mistral-Interact)]<br>
-  <small>▸ Featured by [AK](https://x.com/arankomatsuzaki/status/1758315401782407584) (10k+ views)</small>
+  <small>▸ Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> AK](https://x.com/arankomatsuzaki/status/1758315401782407584) (10k+ views)</small>
 
 - [UltraFeedback: Boosting Language Models with High-quality Feedback](https://arxiv.org/pdf/2310.01377)<br>
   Ganqu Cui\*, Lifan Yuan\*, Ning Ding, Guanming Yao, **Bingxiang He**, Wei Zhu, Yuan Ni, Guotong Xie, Ruobing Xie, Yankai Lin, Zhiyuan Liu, Maosong Sun<br>
   *ICML 2024* [[GitHub 350+ Stars](https://github.com/OpenBMB/UltraFeedback)] [[Data]](https://huggingface.co/datasets/openbmb/UltraFeedback)<br>
-  <small>▸ Featured by [Thomas Wolf](https://x.com/Thom_Wolf/status/1720503998518640703) (170k+ views)</small>
+  <small>▸ Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> Thomas Wolf](https://x.com/Thom_Wolf/status/1720503998518640703) (170k+ views)</small>
 
 - [Beat LLMs at Their Own Game: Zero-Shot LLM-Generated Text Detection via Querying ChatGPT](https://aclanthology.org/2023.emnlp-main.463)<br>
   Biru Zhu, Lifan Yuan, Ganqu Cui, Yangyi Chen, Chong Fu, **Bingxiang He**, Yangdong Deng, Zhiyuan Liu, Maosong Sun, Ming Gu<br>
@@ -218,7 +219,7 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 
 - [A Unified Evaluation of Textual Backdoor Learning: Frameworks and Benchmarks](https://arxiv.org/pdf/2206.08514)<br>
   Ganqu Cui\*, Lifan Yuan\*, **Bingxiang He**, Yangyi Chen, Zhiyuan Liu, Maosong Sun<br>
-  *NeurIPS Datasets & Benchmarks 2022* **(Spotlight)** [[GitHub 200+ Stars]](https://github.com/thunlp/OpenBackdoor)
+  *NeurIPS Datasets & Benchmarks 2022* **(Spotlight)** [<i class="fab fa-github" aria-hidden="true"></i> GitHub 200+ Stars](https://github.com/thunlp/OpenBackdoor)
 
 <span class='anchor' id='educations'></span>
 
@@ -278,8 +279,8 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 - AutoSFT → AutoRLBench: When AI builds itself / AI-for-AI in Post-Training. [CSSA Cambridge](https://mp.weixin.qq.com/s/wA-e6I1nVQdHHVfMRxLBSw). [T-ONE Session 1](https://mp.weixin.qq.com/s/0KLxfxdPDb7jMdvCgDW7tg) & [Session 2](https://mp.weixin.qq.com/s/xhbdjpM4L8WbTadsbngQyg). [Aseed](https://thu-cube-ai.feishu.link/app/app_17g58tzstwv/events/reczz28fkEWnOBPJ). [BAAI](https://event.baai.ac.cn/activities/1105). [QingKeAI](https://qingkeai.online/blog/AutoSFT-AutoRLBench). *2026.11 - 2026.12*
 - AMA (Ask Me Anything) on RSI as the host, related to [AutoSFT](https://arxiv.org/pdf/2610.22194) and  [AutoRLBench](https://thinking-space.github.io/AutoRLBench/). [QingKeAI](https://qingkeai.online/blog/2026-RSI) ([recap](https://mp.weixin.qq.com/s/k7ZxRP-QJJA9B5V1sZwRTA)). *2026.10*
 - Rethinking OPD [I](https://arxiv.org/pdf/2604.13016) & [II](https://arxiv.org/pdf/2609.04172). [QingKeAI](https://qingkeai.online/blog/Rethinking-OPD-talk). [BAAI](https://mp.weixin.qq.com/s/VTTcJRDHWppqB1-WW4TAkg). [Shanghai AI Lab](https://www.xiaohongshu.com/explore/6ab4f79e0000000013018eec). [DINQ Session 1](https://mp.weixin.qq.com/s/zwCWTr1TM99UofaHRMaHVw) ([recap](https://mp.weixin.qq.com/s/duzfHjwMtX4OMXRa4D3seA)). *2026.09*
-- [Rethinking OPD II: One-Shot OPD](https://arxiv.org/pdf/2609.04172). Paper walk-through on [YouTube](https://www.youtube.com/watch?v=gR-wGiTBd58). Featured by [Kian Kyars](https://x.com/neuralkian/status/2096467880909111300). *2026.08*
-- [Rethinking OPD I](https://arxiv.org/pdf/2604.13016). Paper walk-through on [YouTube](https://www.youtube.com/watch?v=i7TqHMHlKQ0). Featured by [Kian Kyars](https://x.com/neuralkian/status/2091238980184392135). *2026.08*
+- [Rethinking OPD II: One-Shot OPD](https://arxiv.org/pdf/2609.04172). Paper walk-through on [YouTube](https://www.youtube.com/watch?v=gR-wGiTBd58). Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> Kian Kyars](https://x.com/neuralkian/status/2096467880909111300). *2026.08*
+- [Rethinking OPD I](https://arxiv.org/pdf/2604.13016). Paper walk-through on [YouTube](https://www.youtube.com/watch?v=i7TqHMHlKQ0). Featured by [<i class="fab fa-twitter" aria-hidden="true"></i> Kian Kyars](https://x.com/neuralkian/status/2091238980184392135). *2026.08*
 - Three Boundaries for Scalable Reinforcement Learning. [Qingyuan InnoVibe 2026 in BAAI](https://event.baai.ac.cn/activities/1030). *2026.06*
 - AMA (Ask Me Anything) for [Rethinking OPD I](https://arxiv.org/pdf/2604.13016). [QingKeAI](https://mp.weixin.qq.com/s/dgZ9Iy2ercIrynrdsXFOMA). *2026.05*
 - Towards Scalable Reinforcement Learning for LLMs. [BAAI](https://event.baai.ac.cn/activities/1054). [NICE](https://weixin.qq.com/sph/A8w25KHX4r). *2026.05*
