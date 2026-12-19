@@ -23,7 +23,7 @@ Hi! I am a third-year Ph.D. student at [Tsinghua University](https://www.tsinghu
 
 My research centers around large foundation models and post-training. My current research topics include:
 
-- **Alignment**: [DRM](https://arxiv.org/pdf/2609.33803), [AIR @COLM25](https://arxiv.org/pdf/2504.03612), [Tell Me More @ACL24](https://arxiv.org/pdf/2402.09205), [Dynamics of Zero-Shot Generalization @ACL25](https://arxiv.org/pdf/2406.11721)
+- **Alignment**: [DRM @ICLR27](https://arxiv.org/pdf/2609.33803), [AIR @COLM25](https://arxiv.org/pdf/2504.03612), [Tell Me More @ACL24](https://arxiv.org/pdf/2402.09205), [Dynamics of Zero-Shot Generalization @ACL25](https://arxiv.org/pdf/2406.11721)
 - **Post-Training**: [Rethinking OPD I @TMLR](https://arxiv.org/pdf/2604.13016), [Rethinking OPD II](https://arxiv.org/pdf/2609.04172), [JustRL @ICLR26-Blog](https://arxiv.org/pdf/2512.16649), [Unsupervised RLVR @ICLR26](https://arxiv.org/pdf/2603.08660)
 - **Recursive Self-Improvement (RSI)**: [AutoSFT](https://arxiv.org/pdf/2610.22194), [AutoRLBench](https://thinking-space.ai/AutoRLBench/), [StudyBench @EMNLP26](https://arxiv.org/pdf/2609.00787), [PACE-Bench @EMNLP26](https://arxiv.org/pdf/2608.14441)
 
@@ -50,6 +50,8 @@ If you are interested in collaboration, please feel free to reach out via e-mail
   .news-list li { padding: 0.12rem 0; }
 </style>
 <ul class="news-list" aria-label="Recent news">
+  <li><em>2026.12</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2604.13016">Rethinking OPD I</a> selected as one of <strong>The Top 100 AI Papers in 2026</strong> <a href="https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026">alphaXiv</a></li>
+  <li><em>2026.12</em>: &nbsp;🎉 <a href="https://arxiv.org/pdf/2609.33803">Diffusion Reward Models</a> accepted by ICLR 2027</li>
   <li><em>2026.12</em>: &nbsp;🎉 Selected for the <strong>NSFC Youth Student Basic Research Project</strong> (国家自然科学基金青年学生基础研究项目)!</li>
   <li><em>2026.11</em>: &nbsp;🎉 Honored to receive the 1984-Class Innovation Future Scholarship (Top 1), Dept. of CST!</li>
   <li><em>2026.11</em>: &nbsp;📣 <a href="https://thinking-space.ai/AutoRLBench/">AutoRLBench</a> has collected 50+ tasks and is still calling for contributions <a href="https://thinking-space.ai/AutoRLBench/blog.html"><i class="fas fa-book" aria-hidden="true"></i> Blog</a></li>
@@ -92,6 +94,7 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 
 
 
+
 <span class='anchor' id='publications'></span>
 
 # 📝 Publications 
@@ -99,6 +102,10 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 (* denotes equal/core contribution, <sup>†</sup> denotes project lead, <sup>‡</sup> indicates corresponding author.)
 
 [<i class="ai ai-google-scholar" aria-hidden="true"></i> Google Scholar](https://scholar.google.com/citations?user=mb36VikAAAAJ) · **3800+ citations**
+
+- [SpinningRL: Efficient RLVR via Theoretical Reward Gain Modeling](https://openreview.net/forum?id=3bWLsX86q3)<br>
+  Yike Zhang, Zhiyuan He, **Bingxiang He**, Xufang Luo, Jihang Xu, Bowen Dong, Tengyu Pan, Zhenyu Li, Yuqing Yang, Jianyong Wang<br>
+  *ICLR 2027* 
 
 - [AutoRLBench: Can AI Agents Diagnose and Repair RL Training Failures?](https://thinking-space.ai/AutoRLBench/)<br>
   **Bingxiang He**<sup>†</sup> and the AutoRLBench Team<br>
@@ -124,7 +131,7 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 
 - [Diffusion Reward Models](https://arxiv.org/pdf/2609.33803)<br>
   Xiangyang Wang\*, **Bingxiang He**\*<sup>‡</sup>, Zeyuan Liu, Jiaze Wang, Ziqing Qiao, Yuxin Zuo, Tianyu Yu, Qianyu Chen, Huan-ang Gao, Cheng Qian, Wenbin Zhang, Ran Li, Youbang Sun, Ning Ding, Yuanchun Shi, Zhiyuan Liu, Chaojun Xiao<sup>‡</sup>, Chun Yu<sup>‡</sup><br>
-  *Preprint* [<i class="fab fa-github" aria-hidden="true"></i> GitHub](https://github.com/thunlp/DRM) [[HF Model]](https://huggingface.co/Teburile/DRM)
+  *ICLR 2027* [<i class="fab fa-github" aria-hidden="true"></i> GitHub](https://github.com/thunlp/DRM) [[HF Model]](https://huggingface.co/Teburile/DRM)
 
   <small>▸[🤗 HF Daily Paper](https://huggingface.co/papers/2609.33803) · [<span class="x-brand-icon" aria-hidden="true">𝕏</span> 32k+ views](https://x.com/HBX_hbx/status/2104779296640467452) · Featured by [<span class="x-brand-icon" aria-hidden="true">𝕏</span> OpenBMB](https://x.com/OpenBMB/status/2105281510928458150), [<i class="fab fa-weixin" aria-hidden="true"></i> TsinghuaNLP](https://mp.weixin.qq.com/s/zsCju7erDq7clxlRubSwDg), [<i class="fab fa-weixin" aria-hidden="true"></i> OpenBMB](https://mp.weixin.qq.com/s/bsaWsCvD8RvftjlpAbVtKg), [<i class="fab fa-weixin" aria-hidden="true"></i> QingKeAI](https://mp.weixin.qq.com/s/nJIVmDqZv3MOzDa1ievetw) · [<i class="fab fa-zhihu" style="color:#0084FF" aria-hidden="true"></i> Zhihu](https://zhuanlan.zhihu.com/p/2088694902305640688)</small>
 
@@ -153,7 +160,7 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 
 - [Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe](https://arxiv.org/pdf/2604.13016)<br>
   Yaxuan Li\*, Yuxin Zuo\*<sup>†</sup>, **Bingxiang He**\*<sup>†</sup>, Jinqian Zhang, Chaojun Xiao<sup>‡</sup>, Cheng Qian, Tianyu Yu, Huan-ang Gao, Wenkai Yang, Zhiyuan Liu<sup>‡</sup>, Ning Ding<sup>‡</sup><br>
-  *TMLR **Journal-to-Conference (J2C) Certification (Top 10%)**, ICML 2026 FoGen Workshop* [<i class="fab fa-github" aria-hidden="true"></i> GitHub 1k+ Stars](https://github.com/Thinking-Space/Rethinking-OPD)<br>
+  *TMLR **Journal-to-Conference (J2C) Certification (Top 10%)**, ICML 2026 FoGen Workshop, **The Top 100 AI Papers in 2026*** [<i class="fab fa-github" aria-hidden="true"></i> GitHub 1k+ Stars](https://github.com/Thinking-Space/Rethinking-OPD) [<i class="fas fa-trophy" aria-hidden="true"></i> Top 100 AI Papers](https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026)<br>
   <small>▸ Adopted by <i class="fab fa-github" aria-hidden="true"></i> [ModelBest (MiniCPM5)](https://github.com/OpenBMB/MiniCPM/tree/minicpm5#what-does-rl--opd-bring) and [ByteDance Seed's veRL](https://github.com/verl-project/verl/pull/6469) · [🤗 #1 on HF Daily Papers](https://huggingface.co/papers/2604.13016) · [<span class="x-brand-icon" aria-hidden="true">𝕏</span> 19k+ views](https://x.com/HBX_hbx/status/2044464414829777354) · Featured by [<span class="x-brand-icon" aria-hidden="true">𝕏</span> AK](https://x.com/_akhaliq/status/2044444138582466652), [<span class="x-brand-icon" aria-hidden="true">𝕏</span> TuringPost](https://x.com/TheTuringPost/status/2046710304999104954), [<i class="fab fa-weixin" aria-hidden="true"></i> QingKeAI](https://mp.weixin.qq.com/s/kBPunQnTnp2GEU3DbZRYGQ), [<i class="fab fa-weixin" aria-hidden="true"></i> Synced](https://mp.weixin.qq.com/s/uUGZc2sireEyCJg8Q200aw), [<i class="fab fa-weixin" aria-hidden="true"></i> OpenBMB](https://mp.weixin.qq.com/s/x32CJozGUhl9RKm0BiaciA), [<i class="fab fa-weixin" aria-hidden="true"></i> TsinghuaNLP](https://mp.weixin.qq.com/s/vbt3JkS782byAzYPhC7NRw)</small>
 
 - [How Far Can Unsupervised RLVR Scale LLM Training?](https://arxiv.org/pdf/2603.08660)<br>
@@ -255,7 +262,7 @@ If you are interested in collaboration, please feel free to reach out via e-mail
 
 # 🎖 Honors and Awards
 * National Natural Science Foundation of China (NSFC) Youth Student Basic Research Project (国家自然科学基金青年学生基础研究项目, ¥300,000), only 3 recipients in the Dept. of CST. *2026.12*
-* 1984-Class Innovation Future Scholarship, First Prize, Dept. of CST, THU (Top 1). *2026.11*
+* 1984-Class Innovation Future Scholarship, First Prize, Dept. of CST, THU (Top 1), [THU CST Alumni](https://mp.weixin.qq.com/s/QXz3Qb4QPPlyXPWSL7lLZQ). *2026.11*
 * TMLR Journal-to-Conference (J2C) Certification for [Rethinking OPD I](https://arxiv.org/pdf/2604.13016) (Top 10%). *2026.11*
 * EMNLP 2026 SAC Highlight Award for [CoDI](https://arxiv.org/pdf/2610.25749) (Oral, ~Top 0.13%). *2026.10*
 * CAST Young Scientific and Technological Talent Development Program (中国科协青年科技人才培育工程博士生专项计划), [THUNLP](https://mp.weixin.qq.com/s/GcJnvz8kLtjtlDIZTuIEDg). *2026.10*
